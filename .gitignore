@@ -12,3 +12,6 @@ wheels/
 # OS / editor
 .DS_Store
 .vscode/
+
+# Local/internal working files (not published)
+docs/
