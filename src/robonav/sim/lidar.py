@@ -4,7 +4,7 @@ import math
 import numpy as np
 
 from robonav.geometry import Pose, goal_in_robot_frame
-from robonav.robot_spec import RANGE_MAX
+from robonav.robot_spec import LIDAR_OFFSET_X, RANGE_MAX
 from robonav.sim.world import Circle, World
 
 EPS = 1e-9
@@ -66,6 +66,13 @@ def scan(pose: Pose, world: World) -> np.ndarray:
 
     return np.minimum(ranges, RANGE_MAX)
 
+def sensor_pose(robot: Pose) -> Pose:
+    """Where the LiDAR is when the robot's centre is at this pose."""
+    return Pose(
+        robot.x + LIDAR_OFFSET_X * math.cos(robot.theta),
+        robot.y + LIDAR_OFFSET_X * math.sin(robot.theta),
+        robot.theta,
+    )
 
 class Lidar:
     """A 5 Hz sensor read by a 10 Hz control loop: each scan is reused."""
@@ -80,6 +87,6 @@ class Lidar:
 
     def read(self, pose: Pose, world: World) -> np.ndarray:
         if self._calls % self.hold_steps == 0:
-            self._last_scan = scan(pose, world)
+            self._last_scan = scan(sensor_pose(pose), world)
         self._calls += 1
         return self._last_scan

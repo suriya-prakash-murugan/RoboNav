@@ -2,6 +2,7 @@
 MAX_LINEAR = 0.22   # m/s
 MAX_ANGULAR = 1.5   # rad/s
 RANGE_MAX = 3.5     # LiDAR range, metres
+LIDAR_OFFSET_X = -0.032  # metres; the sensor sits behind the robot's centre
 MAX_LINEAR_ACCEL = 0.5   # m/s^2
 MAX_ANGULAR_ACCEL = 3.0  # rad/s^2
 

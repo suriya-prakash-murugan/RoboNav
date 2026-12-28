@@ -53,4 +53,10 @@ def test_lidar_reuses_each_scan_for_two_reads():
     second = lidar.read(Pose(3.0, 1.5, 0), World())
     third = lidar.read(Pose(3.0, 1.5, 0), World())
     assert second[0] == pytest.approx(first[0])   # moved, but still the old scan
-    assert third[0] == pytest.approx(2.0)         # fresh scan
+    assert third[0] == pytest.approx(2.032)         # fresh scan
+
+def test_lidar_sits_behind_the_robot_centre():
+    s = Lidar().read(Pose(2.0, 1.5, math.pi / 2), World())  # facing north
+    assert s[180] == pytest.approx(1.468)  # the wall behind is 3.2 cm closer
+
+
