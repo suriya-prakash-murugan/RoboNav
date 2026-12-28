@@ -19,3 +19,7 @@ def step_pose(pose: Pose, v: float, omega: float, dt: float) -> Pose:
         y = pose.y - radius * (math.cos(theta_new) - math.cos(pose.theta))
 
     return Pose(x, y, wrap_angle(theta_new))
+
+def limit_change(current: float, target: float, max_change: float) -> float:
+    """Move from current towards target, but by no more than max_change."""
+    return current + max(-max_change, min(max_change, target - current))
