@@ -1,0 +1,41 @@
+{
+  "random": {
+    "episodes": 100,
+    "success_rate": 0.01,
+    "collision_rate": 0.98,
+    "timeout_rate": 0.01,
+    "time_to_goal_s": 48.2,
+    "path_length_m": 5.098124808596131,
+    "path_efficiency": 0.4844803978684407,
+    "min_clearance_m": 0.012014026407834832,
+    "action_change": 1.046490858144726,
+    "latency_p50_ms": 0.0032089992600958794,
+    "latency_p99_ms": 0.011981999705312774
+  },
+  "reactive": {
+    "episodes": 100,
+    "success_rate": 0.97,
+    "collision_rate": 0.0,
+    "timeout_rate": 0.03,
+    "time_to_goal_s": 13.51855670103093,
+    "path_length_m": 2.7520663438826762,
+    "path_efficiency": 0.9596598883557728,
+    "min_clearance_m": 0.2807336682755868,
+    "action_change": 0.07018509668779555,
+    "latency_p50_ms": 0.21001999994041398,
+    "latency_p99_ms": 0.33257296112424223
+  },
+  "ppo": {
+    "episodes": 100,
+    "success_rate": 0.95,
+    "collision_rate": 0.05,
+    "timeout_rate": 0.0,
+    "time_to_goal_s": 13.786315789473683,
+    "path_length_m": 2.88689209334619,
+    "path_efficiency": 0.9168869182200056,
+    "min_clearance_m": 0.3204826821036053,
+    "action_change": 0.17422636150743703,
+    "latency_p50_ms": 0.14552599895978346,
+    "latency_p99_ms": 0.25582741985999746
+  }
+}

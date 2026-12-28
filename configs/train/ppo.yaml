@@ -1,0 +1,9 @@
+run_name: ppo_base
+seed: 0
+total_steps: 500000
+n_envs: 8
+n_steps: 512
+batch_size: 256
+n_epochs: 10
+learning_rate: 0.0003
+gamma: 0.995
