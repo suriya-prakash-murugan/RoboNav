@@ -5,6 +5,7 @@ import torch
 from stable_baselines3 import PPO
 from stable_baselines3.common.env_util import make_vec_env
 from stable_baselines3.common.vec_env import VecNormalize
+from stable_baselines3.common.callbacks import CheckpointCallback
 
 from robonav.training.callbacks import CollisionRateCallback
 from robonav.training.tracking import MLflowCallback
@@ -31,7 +32,11 @@ def train(config: TrainConfig, output_dir: Path = Path("models")) -> Path:
         verbose=1,
     )
     name = f"{config.run_name}_seed{config.seed}"
-    model.learn(total_timesteps=config.total_steps, callback=[CollisionRateCallback(), MLflowCallback()], tb_log_name=name, log_interval=1)
+    checkpoints = CheckpointCallback(
+        save_freq=max(250_000 // config.n_envs, 1),  # counted per env
+        save_path=str(output_dir / "checkpoints" / name),
+    )
+    model.learn(total_timesteps=config.total_steps, callback=[CollisionRateCallback(), MLflowCallback(), checkpoints], tb_log_name=name, log_interval=1)
 
     output_dir.mkdir(parents=True, exist_ok=True)
     path = output_dir / f"{name}.zip"

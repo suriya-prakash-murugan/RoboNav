@@ -5,6 +5,7 @@ import numpy as np
 from stable_baselines3 import PPO
 
 from robonav.policies.base import Policy
+from robonav.perception.observation import OBS_SIZE
 
 
 class SB3Policy(Policy):
@@ -12,6 +13,9 @@ class SB3Policy(Policy):
 
     def __init__(self, path: str | Path):
         self.model = PPO.load(path, device="cpu")
+        expected = self.model.observation_space.shape
+        if expected != (OBS_SIZE,):
+            raise ValueError(f"model expects {expected} inputs, but we produce {OBS_SIZE}")
 
     def predict(self, obs: np.ndarray) -> np.ndarray:
         action, _ = self.model.predict(obs, deterministic=True)
