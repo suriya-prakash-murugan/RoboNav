@@ -4,7 +4,10 @@ from pathlib import Path
 import torch
 from stable_baselines3 import PPO
 from stable_baselines3.common.env_util import make_vec_env
+from stable_baselines3.common.vec_env import VecNormalize
 
+from robonav.training.callbacks import CollisionRateCallback
+from robonav.training.tracking import MLflowCallback
 from robonav.envs.navigation_env import NavigationEnv
 from robonav.training.config import TrainConfig
 
@@ -12,6 +15,8 @@ from robonav.training.config import TrainConfig
 def train(config: TrainConfig, output_dir: Path = Path("models")) -> Path:
     torch.set_num_threads(1)  # small network: extra threads only add overhead
     envs = make_vec_env(NavigationEnv, n_envs=config.n_envs, seed=config.seed)
+    if config.normalize_reward:
+        envs = VecNormalize(envs, norm_obs=False, norm_reward=True, gamma=config.gamma)
     model = PPO(
         "MlpPolicy",
         envs,
@@ -26,7 +31,7 @@ def train(config: TrainConfig, output_dir: Path = Path("models")) -> Path:
         verbose=1,
     )
     name = f"{config.run_name}_seed{config.seed}"
-    model.learn(total_timesteps=config.total_steps, tb_log_name=name, log_interval=10)
+    model.learn(total_timesteps=config.total_steps, callback=[CollisionRateCallback(), MLflowCallback()], tb_log_name=name, log_interval=1)
 
     output_dir.mkdir(parents=True, exist_ok=True)
     path = output_dir / f"{name}.zip"

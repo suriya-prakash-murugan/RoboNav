@@ -17,6 +17,7 @@ class TrainConfig(BaseModel):
     n_epochs: int = Field(gt=0)
     learning_rate: float = Field(gt=0)
     gamma: float = Field(gt=0, lt=1)
+    normalize_reward: bool = False
 
 
 def load_config(path: str | Path) -> TrainConfig:

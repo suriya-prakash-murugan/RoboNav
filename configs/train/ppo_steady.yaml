@@ -1,0 +1,10 @@
+run_name: ppo_steady
+seed: 0
+total_steps: 1500000
+n_envs: 8
+n_steps: 2048
+batch_size: 1024
+n_epochs: 10
+learning_rate: 0.0003
+gamma: 0.99
+normalize_reward: true
