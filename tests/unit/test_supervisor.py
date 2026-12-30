@@ -13,9 +13,6 @@ from robonav.safety.supervisor import SafetySupervisor
 
 EMPTY = np.full(360, 3.5)
 HEALTHY = SensorData(EMPTY, 10.0, Pose(1, 1, 0), 0.0, 0.0, 10.0)
-WALL_AHEAD = EMPTY.copy()
-WALL_AHEAD[:21] = 0.21    # straight ahead and slightly left
-WALL_AHEAD[-20:] = 0.21   # slightly right
 
 
 def check(v=0.2, omega=0.5, now=10.0, **changes):
@@ -32,11 +29,15 @@ def test_too_fast_is_limited():
     assert (d.v, d.omega, d.reason) == (MAX_LINEAR, -MAX_ANGULAR, "over the limit")
 
 
-def test_obstacle_ahead_stops_driving_but_not_turning():
-    d = check(v=0.2, omega=1.0, scan=WALL_AHEAD)
-    assert d.v == 0.0
-    assert d.omega == 1.0
-    assert d.reason == "too close"
+@pytest.mark.parametrize("beams, turn", [
+    (slice(10, 40), -1.0),    # obstacle ahead on the left: turn right
+    (slice(320, 350), 1.0),   # obstacle ahead on the right: turn left
+])
+def test_blocked_robot_turns_away_from_the_obstacle(beams, turn):
+    scan = EMPTY.copy()
+    scan[beams] = 0.21
+    d = check(v=0.2, omega=0.0, scan=scan)
+    assert (d.v, d.omega, d.reason) == (0.0, turn, "too close")
 
 
 def test_old_scan_means_slower():
