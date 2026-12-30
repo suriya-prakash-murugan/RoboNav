@@ -1,4 +1,7 @@
 """Robot limits shared by the simulator and the real robot."""
+DT = 0.1             # seconds per control step (10 Hz)
+ROBOT_RADIUS = 0.13  # metres
+
 MAX_LINEAR = 0.22   # m/s
 MAX_ANGULAR = 1.5   # rad/s
 RANGE_MAX = 3.5     # LiDAR range, metres

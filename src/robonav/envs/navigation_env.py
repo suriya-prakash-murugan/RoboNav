@@ -6,12 +6,11 @@ from gymnasium import spaces
 from robonav.envs.rewards import RewardConfig, compute_reward
 from robonav.geometry import goal_in_robot_frame
 from robonav.perception.observation import OBS_SIZE, build_observation
-from robonav.robot_spec import MAX_ANGULAR_ACCEL, MAX_LINEAR_ACCEL, action_to_command
-from robonav.sim.kinematics import limit_change, step_pose
+from robonav.robot_spec import DT, MAX_ANGULAR_ACCEL, MAX_LINEAR_ACCEL, action_to_command
+from robonav.kinematics import limit_change, step_pose
 from robonav.sim.lidar import Lidar
 from robonav.sim.scenario import random_scenario
 
-DT = 0.1              # seconds per step (10 Hz)
 GOAL_TOLERANCE = 0.2  # metres
 STOP_ACTION = np.array([-1.0, 0.0], dtype=np.float32)
 

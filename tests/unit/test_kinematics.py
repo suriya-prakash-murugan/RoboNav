@@ -2,7 +2,7 @@ import math
 
 import pytest
 
-from robonav.sim.kinematics import Pose, step_pose
+from robonav.kinematics import Pose, step_pose
 
 
 def test_drives_straight():
