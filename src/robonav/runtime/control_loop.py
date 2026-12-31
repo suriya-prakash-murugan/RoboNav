@@ -30,12 +30,12 @@ class DriveResult:
 class ControlLoop:
     def __init__(
         self, robot: RobotInterface, policy: Policy, supervisor: SafetySupervisor,
-        recorder: Recorder | None = None,
+        *recorders: Recorder,
     ):
         self.robot = robot
         self.runner = PolicyRunner(policy)
         self.supervisor = supervisor
-        self.recorder = recorder
+        self.recorders = recorders
         self.recovery = Recovery()
         self.prev_action = STOP_ACTION
 
@@ -71,8 +71,8 @@ class ControlLoop:
         if self.runner.too_slow:
             decision = Decision(0.0, 0.0, decision.reason or "policy too slow")
         state = mission.update(self.robot.now(), data.pose, decision.reason)
-        if self.recorder:
-            self.recorder.record(self.robot.now(), data, (v, omega), decision, state)
+        for recorder in self.recorders:
+            recorder.record(self.robot.now(), data, (v, omega), decision, state)
 
         # 4. Act
         if mission.finished:

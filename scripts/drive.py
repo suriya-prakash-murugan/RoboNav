@@ -14,29 +14,9 @@ from robonav.policies.sb3_policy import SB3Policy
 from robonav.registry.models import ModelRegistry
 from robonav.runtime.control_loop import ControlLoop
 from robonav.runtime.sim_robot import SimRobot
-from robonav.safety.supervisor import Decision, SafetySupervisor
+from robonav.safety.supervisor import SafetySupervisor
 from robonav.runtime.recorder import Recorder
-
-
-class NoSupervisor(SafetySupervisor):
-    """Lets every command through. Simulation only!"""
-
-    def check(self, v, omega, data, now):
-        return Decision(v, omega)
-
-
-class WatchedRobot(SimRobot):
-    """Remembers whether it ever touched anything."""
-
-    crashed = False
-
-    def _tick(self):
-        if not self.crashed:  # a crashed robot stays where it is
-            super()._tick()
-            self.crashed = self.clearance <= 0
-        else:
-            self.ticks += 1
-
+from robonav.evaluation.conditions import NoSupervisor, WatchedRobot 
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--policy", choices=["champion", "reactive", "random"], default="champion")
