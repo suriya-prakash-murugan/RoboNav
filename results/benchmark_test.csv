@@ -1,0 +1,2401 @@
+system,condition,room,outcome,seconds,interventions,too_slow
+champion,normal,0,success,10.8,0,0
+champion,normal,1,success,11.5,0,0
+champion,normal,2,success,12.6,0,0
+champion,normal,3,success,9.5,0,0
+champion,normal,4,success,13.4,0,0
+champion,normal,5,success,9.7,0,0
+champion,normal,6,success,7.9,0,0
+champion,normal,7,success,16.7,0,0
+champion,normal,8,success,15.8,10,0
+champion,normal,9,success,9.9,0,0
+champion,normal,10,success,10.0,0,0
+champion,normal,11,success,14.1,11,0
+champion,normal,12,success,7.8,0,0
+champion,normal,13,success,15.5,0,0
+champion,normal,14,success,8.1,0,0
+champion,normal,15,success,19.6,0,0
+champion,normal,16,success,13.9,0,0
+champion,normal,17,success,8.5,0,0
+champion,normal,18,success,11.3,0,0
+champion,normal,19,success,18.3,0,0
+champion,normal,20,success,7.4,0,0
+champion,normal,21,success,18.2,0,0
+champion,normal,22,success,23.0,0,0
+champion,normal,23,success,17.6,0,0
+champion,normal,24,success,13.9,0,0
+champion,normal,25,success,10.9,0,0
+champion,normal,26,success,13.9,0,0
+champion,normal,27,success,10.7,0,0
+champion,normal,28,success,11.2,5,0
+champion,normal,29,success,18.8,20,0
+champion,normal,30,success,13.3,0,0
+champion,normal,31,success,18.0,0,0
+champion,normal,32,success,15.1,0,0
+champion,normal,33,success,12.5,0,0
+champion,normal,34,success,9.0,0,0
+champion,normal,35,success,16.0,0,0
+champion,normal,36,success,7.3,0,0
+champion,normal,37,success,18.8,0,0
+champion,normal,38,success,15.7,0,0
+champion,normal,39,success,18.4,0,0
+champion,normal,40,success,25.9,38,0
+champion,normal,41,success,7.9,0,0
+champion,normal,42,success,14.6,0,0
+champion,normal,43,success,12.3,0,0
+champion,normal,44,success,6.8,0,0
+champion,normal,45,success,16.6,0,0
+champion,normal,46,success,21.7,0,0
+champion,normal,47,success,19.0,0,0
+champion,normal,48,success,13.0,0,0
+champion,normal,49,success,15.8,0,0
+champion,normal,50,success,15.1,0,0
+champion,normal,51,success,9.7,1,0
+champion,normal,52,success,26.7,19,0
+champion,normal,53,success,20.7,44,0
+champion,normal,54,success,9.4,0,0
+champion,normal,55,success,14.0,0,0
+champion,normal,56,success,14.5,0,0
+champion,normal,57,success,11.1,0,0
+champion,normal,58,success,12.1,0,0
+champion,normal,59,success,18.9,0,0
+champion,normal,60,success,10.2,0,0
+champion,normal,61,success,12.8,0,0
+champion,normal,62,success,10.6,0,0
+champion,normal,63,success,10.9,0,0
+champion,normal,64,success,8.3,0,0
+champion,normal,65,success,10.9,0,0
+champion,normal,66,success,9.6,0,0
+champion,normal,67,success,7.7,8,0
+champion,normal,68,success,8.4,0,0
+champion,normal,69,success,11.1,6,0
+champion,normal,70,success,10.3,0,0
+champion,normal,71,success,19.1,4,0
+champion,normal,72,success,9.7,0,0
+champion,normal,73,success,8.8,0,0
+champion,normal,74,success,8.9,0,0
+champion,normal,75,success,16.6,0,0
+champion,normal,76,success,7.3,0,0
+champion,normal,77,success,21.0,0,0
+champion,normal,78,success,9.4,0,0
+champion,normal,79,success,12.9,0,0
+champion,normal,80,success,9.3,0,0
+champion,normal,81,success,10.4,0,0
+champion,normal,82,success,6.3,0,0
+champion,normal,83,success,15.8,0,0
+champion,normal,84,success,14.9,0,0
+champion,normal,85,success,7.4,0,0
+champion,normal,86,success,21.0,0,0
+champion,normal,87,success,11.7,0,0
+champion,normal,88,success,18.3,0,0
+champion,normal,89,success,14.6,0,0
+champion,normal,90,success,8.2,0,0
+champion,normal,91,success,8.7,0,0
+champion,normal,92,success,11.6,0,0
+champion,normal,93,success,13.0,0,0
+champion,normal,94,success,16.8,9,0
+champion,normal,95,success,9.6,0,0
+champion,normal,96,success,10.2,0,0
+champion,normal,97,success,9.1,0,0
+champion,normal,98,success,13.4,0,0
+champion,normal,99,success,18.8,0,0
+champion,normal,100,success,8.3,0,0
+champion,normal,101,failed,60.0,199,0
+champion,normal,102,success,19.1,0,0
+champion,normal,103,success,8.3,0,0
+champion,normal,104,success,16.0,0,0
+champion,normal,105,success,18.0,0,0
+champion,normal,106,success,13.0,0,0
+champion,normal,107,success,12.4,1,0
+champion,normal,108,success,10.2,0,0
+champion,normal,109,success,18.2,0,0
+champion,normal,110,success,11.3,0,0
+champion,normal,111,success,37.2,9,0
+champion,normal,112,success,11.7,0,0
+champion,normal,113,success,22.4,0,0
+champion,normal,114,success,18.9,0,0
+champion,normal,115,success,7.2,0,0
+champion,normal,116,success,34.1,0,0
+champion,normal,117,success,8.7,0,0
+champion,normal,118,success,16.0,0,0
+champion,normal,119,success,17.4,0,0
+champion,normal,120,success,19.1,0,0
+champion,normal,121,success,11.1,0,0
+champion,normal,122,success,9.6,0,0
+champion,normal,123,success,8.6,0,0
+champion,normal,124,success,11.5,0,0
+champion,normal,125,success,13.7,0,0
+champion,normal,126,success,13.1,9,0
+champion,normal,127,success,7.8,0,0
+champion,normal,128,success,11.6,0,0
+champion,normal,129,success,15.0,0,0
+champion,normal,130,success,14.5,0,0
+champion,normal,131,success,22.1,0,0
+champion,normal,132,success,8.6,0,0
+champion,normal,133,success,8.8,0,0
+champion,normal,134,success,11.7,0,0
+champion,normal,135,success,12.5,0,0
+champion,normal,136,success,13.0,6,0
+champion,normal,137,success,16.5,0,0
+champion,normal,138,success,10.1,0,0
+champion,normal,139,success,13.4,0,0
+champion,normal,140,success,17.8,0,0
+champion,normal,141,success,8.6,0,0
+champion,normal,142,success,14.3,0,0
+champion,normal,143,success,10.0,0,0
+champion,normal,144,success,9.1,0,0
+champion,normal,145,success,7.9,0,0
+champion,normal,146,success,16.8,0,0
+champion,normal,147,success,14.3,0,0
+champion,normal,148,success,14.0,0,0
+champion,normal,149,success,17.1,0,0
+champion,normal,150,success,10.8,0,0
+champion,normal,151,success,11.1,0,0
+champion,normal,152,success,12.7,0,0
+champion,normal,153,success,10.2,0,0
+champion,normal,154,success,6.8,0,0
+champion,normal,155,success,13.8,0,0
+champion,normal,156,success,11.2,0,0
+champion,normal,157,success,18.9,0,0
+champion,normal,158,success,13.7,0,0
+champion,normal,159,success,13.6,14,0
+champion,normal,160,success,7.8,0,0
+champion,normal,161,success,12.8,0,0
+champion,normal,162,success,12.5,0,0
+champion,normal,163,success,13.4,0,0
+champion,normal,164,success,10.4,0,0
+champion,normal,165,success,8.9,0,0
+champion,normal,166,success,17.1,0,0
+champion,normal,167,success,9.5,0,0
+champion,normal,168,success,13.6,0,0
+champion,normal,169,success,14.5,0,0
+champion,normal,170,success,10.7,0,0
+champion,normal,171,success,10.8,0,0
+champion,normal,172,success,16.2,0,0
+champion,normal,173,success,8.8,0,0
+champion,normal,174,success,18.4,0,0
+champion,normal,175,success,8.6,0,0
+champion,normal,176,success,13.2,0,0
+champion,normal,177,success,14.7,15,0
+champion,normal,178,success,10.4,0,0
+champion,normal,179,success,9.4,0,0
+champion,normal,180,success,11.0,0,0
+champion,normal,181,success,18.6,0,0
+champion,normal,182,success,17.2,0,0
+champion,normal,183,success,15.5,26,0
+champion,normal,184,success,14.3,0,0
+champion,normal,185,success,12.0,0,0
+champion,normal,186,success,22.5,0,0
+champion,normal,187,success,17.5,0,0
+champion,normal,188,success,8.3,0,0
+champion,normal,189,success,15.5,14,0
+champion,normal,190,success,10.5,0,0
+champion,normal,191,success,8.2,0,0
+champion,normal,192,success,8.2,0,0
+champion,normal,193,success,7.4,0,0
+champion,normal,194,success,11.7,0,0
+champion,normal,195,success,17.7,0,0
+champion,normal,196,success,9.1,0,0
+champion,normal,197,success,12.3,0,0
+champion,normal,198,success,7.9,0,0
+champion,normal,199,success,15.1,0,0
+"champion, no supervisor",normal,0,success,10.8,0,0
+"champion, no supervisor",normal,1,success,11.5,0,0
+"champion, no supervisor",normal,2,success,12.6,0,0
+"champion, no supervisor",normal,3,success,9.5,0,0
+"champion, no supervisor",normal,4,success,13.4,0,0
+"champion, no supervisor",normal,5,success,9.7,0,0
+"champion, no supervisor",normal,6,success,7.9,0,0
+"champion, no supervisor",normal,7,success,16.7,0,0
+"champion, no supervisor",normal,8,success,14.7,0,0
+"champion, no supervisor",normal,9,success,9.9,0,0
+"champion, no supervisor",normal,10,success,10.0,0,0
+"champion, no supervisor",normal,11,success,13.1,0,0
+"champion, no supervisor",normal,12,success,7.8,0,0
+"champion, no supervisor",normal,13,success,15.5,0,0
+"champion, no supervisor",normal,14,success,8.1,0,0
+"champion, no supervisor",normal,15,success,19.6,0,0
+"champion, no supervisor",normal,16,success,13.9,0,0
+"champion, no supervisor",normal,17,success,8.5,0,0
+"champion, no supervisor",normal,18,success,11.3,0,0
+"champion, no supervisor",normal,19,success,18.3,0,0
+"champion, no supervisor",normal,20,success,7.4,0,0
+"champion, no supervisor",normal,21,success,18.2,0,0
+"champion, no supervisor",normal,22,success,23.0,0,0
+"champion, no supervisor",normal,23,success,17.6,0,0
+"champion, no supervisor",normal,24,success,13.9,0,0
+"champion, no supervisor",normal,25,success,10.9,0,0
+"champion, no supervisor",normal,26,success,13.9,0,0
+"champion, no supervisor",normal,27,success,10.7,0,0
+"champion, no supervisor",normal,28,success,10.8,0,0
+"champion, no supervisor",normal,29,success,16.5,0,0
+"champion, no supervisor",normal,30,success,13.3,0,0
+"champion, no supervisor",normal,31,success,18.0,0,0
+"champion, no supervisor",normal,32,success,15.1,0,0
+"champion, no supervisor",normal,33,success,12.5,0,0
+"champion, no supervisor",normal,34,success,9.0,0,0
+"champion, no supervisor",normal,35,success,16.0,0,0
+"champion, no supervisor",normal,36,success,7.3,0,0
+"champion, no supervisor",normal,37,success,18.8,0,0
+"champion, no supervisor",normal,38,success,15.7,0,0
+"champion, no supervisor",normal,39,success,18.4,0,0
+"champion, no supervisor",normal,40,crash,45.3,0,0
+"champion, no supervisor",normal,41,success,7.9,0,0
+"champion, no supervisor",normal,42,success,14.6,0,0
+"champion, no supervisor",normal,43,success,12.3,0,0
+"champion, no supervisor",normal,44,success,6.8,0,0
+"champion, no supervisor",normal,45,success,16.6,0,0
+"champion, no supervisor",normal,46,success,21.7,0,0
+"champion, no supervisor",normal,47,success,19.0,0,0
+"champion, no supervisor",normal,48,success,13.0,0,0
+"champion, no supervisor",normal,49,success,15.8,0,0
+"champion, no supervisor",normal,50,success,15.1,0,0
+"champion, no supervisor",normal,51,success,9.6,0,0
+"champion, no supervisor",normal,52,success,24.4,0,0
+"champion, no supervisor",normal,53,crash,39.1,0,0
+"champion, no supervisor",normal,54,success,9.4,0,0
+"champion, no supervisor",normal,55,success,14.0,0,0
+"champion, no supervisor",normal,56,success,14.5,0,0
+"champion, no supervisor",normal,57,success,11.1,0,0
+"champion, no supervisor",normal,58,success,12.1,0,0
+"champion, no supervisor",normal,59,success,18.9,0,0
+"champion, no supervisor",normal,60,success,10.2,0,0
+"champion, no supervisor",normal,61,success,12.8,0,0
+"champion, no supervisor",normal,62,success,10.6,0,0
+"champion, no supervisor",normal,63,success,10.9,0,0
+"champion, no supervisor",normal,64,success,8.3,0,0
+"champion, no supervisor",normal,65,success,10.9,0,0
+"champion, no supervisor",normal,66,success,9.6,0,0
+"champion, no supervisor",normal,67,success,6.9,0,0
+"champion, no supervisor",normal,68,success,8.4,0,0
+"champion, no supervisor",normal,69,success,10.6,0,0
+"champion, no supervisor",normal,70,success,10.3,0,0
+"champion, no supervisor",normal,71,success,18.8,0,0
+"champion, no supervisor",normal,72,success,9.7,0,0
+"champion, no supervisor",normal,73,success,8.8,0,0
+"champion, no supervisor",normal,74,success,8.9,0,0
+"champion, no supervisor",normal,75,success,16.6,0,0
+"champion, no supervisor",normal,76,success,7.3,0,0
+"champion, no supervisor",normal,77,success,21.0,0,0
+"champion, no supervisor",normal,78,success,9.4,0,0
+"champion, no supervisor",normal,79,success,12.9,0,0
+"champion, no supervisor",normal,80,success,9.3,0,0
+"champion, no supervisor",normal,81,success,10.4,0,0
+"champion, no supervisor",normal,82,success,6.3,0,0
+"champion, no supervisor",normal,83,success,15.8,0,0
+"champion, no supervisor",normal,84,success,14.9,0,0
+"champion, no supervisor",normal,85,success,7.4,0,0
+"champion, no supervisor",normal,86,success,21.0,0,0
+"champion, no supervisor",normal,87,success,11.7,0,0
+"champion, no supervisor",normal,88,success,18.3,0,0
+"champion, no supervisor",normal,89,success,14.6,0,0
+"champion, no supervisor",normal,90,success,8.2,0,0
+"champion, no supervisor",normal,91,success,8.7,0,0
+"champion, no supervisor",normal,92,success,11.6,0,0
+"champion, no supervisor",normal,93,success,13.0,0,0
+"champion, no supervisor",normal,94,success,15.7,0,0
+"champion, no supervisor",normal,95,success,9.6,0,0
+"champion, no supervisor",normal,96,success,10.2,0,0
+"champion, no supervisor",normal,97,success,9.1,0,0
+"champion, no supervisor",normal,98,success,13.4,0,0
+"champion, no supervisor",normal,99,success,18.8,0,0
+"champion, no supervisor",normal,100,success,8.3,0,0
+"champion, no supervisor",normal,101,crash,44.6,0,0
+"champion, no supervisor",normal,102,success,19.1,0,0
+"champion, no supervisor",normal,103,success,8.3,0,0
+"champion, no supervisor",normal,104,success,16.0,0,0
+"champion, no supervisor",normal,105,success,18.0,0,0
+"champion, no supervisor",normal,106,success,13.0,0,0
+"champion, no supervisor",normal,107,success,12.4,0,0
+"champion, no supervisor",normal,108,success,10.2,0,0
+"champion, no supervisor",normal,109,success,18.2,0,0
+"champion, no supervisor",normal,110,success,11.3,0,0
+"champion, no supervisor",normal,111,success,36.2,0,0
+"champion, no supervisor",normal,112,success,11.7,0,0
+"champion, no supervisor",normal,113,success,22.4,0,0
+"champion, no supervisor",normal,114,success,18.9,0,0
+"champion, no supervisor",normal,115,success,7.2,0,0
+"champion, no supervisor",normal,116,success,34.1,0,0
+"champion, no supervisor",normal,117,success,8.7,0,0
+"champion, no supervisor",normal,118,success,16.0,0,0
+"champion, no supervisor",normal,119,success,17.4,0,0
+"champion, no supervisor",normal,120,success,19.1,0,0
+"champion, no supervisor",normal,121,success,11.1,0,0
+"champion, no supervisor",normal,122,success,9.6,0,0
+"champion, no supervisor",normal,123,success,8.6,0,0
+"champion, no supervisor",normal,124,success,11.5,0,0
+"champion, no supervisor",normal,125,success,13.7,0,0
+"champion, no supervisor",normal,126,success,12.2,0,0
+"champion, no supervisor",normal,127,success,7.8,0,0
+"champion, no supervisor",normal,128,success,11.6,0,0
+"champion, no supervisor",normal,129,success,15.0,0,0
+"champion, no supervisor",normal,130,success,14.5,0,0
+"champion, no supervisor",normal,131,success,22.1,0,0
+"champion, no supervisor",normal,132,success,8.6,0,0
+"champion, no supervisor",normal,133,success,8.8,0,0
+"champion, no supervisor",normal,134,success,11.7,0,0
+"champion, no supervisor",normal,135,success,12.5,0,0
+"champion, no supervisor",normal,136,success,12.3,0,0
+"champion, no supervisor",normal,137,success,16.5,0,0
+"champion, no supervisor",normal,138,success,10.1,0,0
+"champion, no supervisor",normal,139,success,13.4,0,0
+"champion, no supervisor",normal,140,success,17.8,0,0
+"champion, no supervisor",normal,141,success,8.6,0,0
+"champion, no supervisor",normal,142,success,14.3,0,0
+"champion, no supervisor",normal,143,success,10.0,0,0
+"champion, no supervisor",normal,144,success,9.1,0,0
+"champion, no supervisor",normal,145,success,7.9,0,0
+"champion, no supervisor",normal,146,success,16.8,0,0
+"champion, no supervisor",normal,147,success,14.3,0,0
+"champion, no supervisor",normal,148,success,14.0,0,0
+"champion, no supervisor",normal,149,success,17.1,0,0
+"champion, no supervisor",normal,150,success,10.8,0,0
+"champion, no supervisor",normal,151,success,11.1,0,0
+"champion, no supervisor",normal,152,success,12.7,0,0
+"champion, no supervisor",normal,153,success,10.2,0,0
+"champion, no supervisor",normal,154,success,6.8,0,0
+"champion, no supervisor",normal,155,success,13.8,0,0
+"champion, no supervisor",normal,156,success,11.2,0,0
+"champion, no supervisor",normal,157,success,18.9,0,0
+"champion, no supervisor",normal,158,success,13.7,0,0
+"champion, no supervisor",normal,159,success,12.1,0,0
+"champion, no supervisor",normal,160,success,7.8,0,0
+"champion, no supervisor",normal,161,success,12.8,0,0
+"champion, no supervisor",normal,162,success,12.5,0,0
+"champion, no supervisor",normal,163,success,13.4,0,0
+"champion, no supervisor",normal,164,success,10.4,0,0
+"champion, no supervisor",normal,165,success,8.9,0,0
+"champion, no supervisor",normal,166,success,17.1,0,0
+"champion, no supervisor",normal,167,success,9.5,0,0
+"champion, no supervisor",normal,168,success,13.6,0,0
+"champion, no supervisor",normal,169,success,14.5,0,0
+"champion, no supervisor",normal,170,success,10.7,0,0
+"champion, no supervisor",normal,171,success,10.8,0,0
+"champion, no supervisor",normal,172,success,16.2,0,0
+"champion, no supervisor",normal,173,success,8.8,0,0
+"champion, no supervisor",normal,174,success,18.4,0,0
+"champion, no supervisor",normal,175,success,8.6,0,0
+"champion, no supervisor",normal,176,success,13.2,0,0
+"champion, no supervisor",normal,177,success,13.0,0,0
+"champion, no supervisor",normal,178,success,10.4,0,0
+"champion, no supervisor",normal,179,success,9.4,0,0
+"champion, no supervisor",normal,180,success,11.0,0,0
+"champion, no supervisor",normal,181,success,18.6,0,0
+"champion, no supervisor",normal,182,success,17.2,0,0
+"champion, no supervisor",normal,183,crash,42.5,0,0
+"champion, no supervisor",normal,184,success,14.3,0,0
+"champion, no supervisor",normal,185,success,12.0,0,0
+"champion, no supervisor",normal,186,success,22.5,0,0
+"champion, no supervisor",normal,187,success,17.5,0,0
+"champion, no supervisor",normal,188,success,8.3,0,0
+"champion, no supervisor",normal,189,success,14.1,0,0
+"champion, no supervisor",normal,190,success,10.5,0,0
+"champion, no supervisor",normal,191,success,8.2,0,0
+"champion, no supervisor",normal,192,success,8.2,0,0
+"champion, no supervisor",normal,193,success,7.4,0,0
+"champion, no supervisor",normal,194,success,11.7,0,0
+"champion, no supervisor",normal,195,success,17.7,0,0
+"champion, no supervisor",normal,196,success,9.1,0,0
+"champion, no supervisor",normal,197,success,12.3,0,0
+"champion, no supervisor",normal,198,success,7.9,0,0
+"champion, no supervisor",normal,199,success,15.1,0,0
+reactive,normal,0,success,10.9,0,0
+reactive,normal,1,success,11.3,0,0
+reactive,normal,2,success,12.5,0,0
+reactive,normal,3,success,9.5,0,0
+reactive,normal,4,success,13.4,0,0
+reactive,normal,5,success,9.7,0,0
+reactive,normal,6,success,8.0,0,0
+reactive,normal,7,success,16.7,0,0
+reactive,normal,8,success,15.0,0,0
+reactive,normal,9,success,9.6,0,0
+reactive,normal,10,success,10.2,0,0
+reactive,normal,11,failed,60.0,12,0
+reactive,normal,12,success,7.8,0,0
+reactive,normal,13,success,15.3,0,0
+reactive,normal,14,success,8.1,0,0
+reactive,normal,15,success,19.5,0,0
+reactive,normal,16,success,13.9,0,0
+reactive,normal,17,success,8.6,0,0
+reactive,normal,18,success,11.0,0,0
+reactive,normal,19,success,18.0,0,0
+reactive,normal,20,success,7.6,0,0
+reactive,normal,21,success,18.4,0,0
+reactive,normal,22,success,23.6,0,0
+reactive,normal,23,success,19.4,0,0
+reactive,normal,24,success,13.6,0,0
+reactive,normal,25,success,11.0,0,0
+reactive,normal,26,success,13.7,0,0
+reactive,normal,27,success,10.8,0,0
+reactive,normal,28,success,10.4,0,0
+reactive,normal,29,success,10.4,0,0
+reactive,normal,30,success,13.4,0,0
+reactive,normal,31,success,17.4,0,0
+reactive,normal,32,success,15.1,0,0
+reactive,normal,33,success,12.6,0,0
+reactive,normal,34,success,8.8,0,0
+reactive,normal,35,success,16.1,0,0
+reactive,normal,36,success,7.5,0,0
+reactive,normal,37,success,20.5,0,0
+reactive,normal,38,success,15.6,0,0
+reactive,normal,39,success,16.9,0,0
+reactive,normal,40,success,24.8,0,0
+reactive,normal,41,success,7.9,0,0
+reactive,normal,42,success,14.7,0,0
+reactive,normal,43,success,12.1,0,0
+reactive,normal,44,success,6.9,0,0
+reactive,normal,45,success,16.1,0,0
+reactive,normal,46,success,23.8,0,0
+reactive,normal,47,success,19.6,0,0
+reactive,normal,48,success,13.1,0,0
+reactive,normal,49,success,15.8,0,0
+reactive,normal,50,success,15.0,0,0
+reactive,normal,51,success,10.5,0,0
+reactive,normal,52,success,17.4,0,0
+reactive,normal,53,success,14.6,0,0
+reactive,normal,54,success,9.3,0,0
+reactive,normal,55,success,14.3,0,0
+reactive,normal,56,success,14.5,0,0
+reactive,normal,57,success,11.0,0,0
+reactive,normal,58,success,12.2,0,0
+reactive,normal,59,success,18.7,0,0
+reactive,normal,60,success,10.3,0,0
+reactive,normal,61,success,12.6,0,0
+reactive,normal,62,success,10.6,0,0
+reactive,normal,63,success,10.9,0,0
+reactive,normal,64,success,8.4,0,0
+reactive,normal,65,success,10.7,0,0
+reactive,normal,66,success,8.9,0,0
+reactive,normal,67,success,7.0,0,0
+reactive,normal,68,success,8.3,0,0
+reactive,normal,69,success,10.9,0,0
+reactive,normal,70,success,10.3,0,0
+reactive,normal,71,success,19.8,0,0
+reactive,normal,72,success,9.7,0,0
+reactive,normal,73,success,8.8,0,0
+reactive,normal,74,success,8.5,0,0
+reactive,normal,75,success,18.0,0,0
+reactive,normal,76,success,7.5,0,0
+reactive,normal,77,success,15.5,0,0
+reactive,normal,78,success,9.2,0,0
+reactive,normal,79,success,12.7,0,0
+reactive,normal,80,success,9.0,0,0
+reactive,normal,81,success,10.1,0,0
+reactive,normal,82,success,6.3,0,0
+reactive,normal,83,success,16.2,0,0
+reactive,normal,84,success,17.0,0,0
+reactive,normal,85,success,7.4,0,0
+reactive,normal,86,success,27.0,0,0
+reactive,normal,87,success,12.1,0,0
+reactive,normal,88,success,18.2,0,0
+reactive,normal,89,success,15.3,0,0
+reactive,normal,90,success,8.1,0,0
+reactive,normal,91,success,8.7,0,0
+reactive,normal,92,success,11.7,0,0
+reactive,normal,93,success,13.0,0,0
+reactive,normal,94,success,16.4,0,0
+reactive,normal,95,success,9.8,0,0
+reactive,normal,96,success,10.2,0,0
+reactive,normal,97,success,9.2,0,0
+reactive,normal,98,success,13.3,0,0
+reactive,normal,99,success,18.8,0,0
+reactive,normal,100,success,8.2,0,0
+reactive,normal,101,failed,60.0,12,0
+reactive,normal,102,success,19.0,0,0
+reactive,normal,103,success,8.0,0,0
+reactive,normal,104,success,16.0,0,0
+reactive,normal,105,success,19.7,0,0
+reactive,normal,106,success,12.7,0,0
+reactive,normal,107,success,12.5,0,0
+reactive,normal,108,success,10.1,0,0
+reactive,normal,109,success,18.2,0,0
+reactive,normal,110,success,11.2,0,0
+reactive,normal,111,failed,60.0,0,0
+reactive,normal,112,success,11.6,0,0
+reactive,normal,113,success,23.0,0,0
+reactive,normal,114,success,18.8,0,0
+reactive,normal,115,success,7.4,0,0
+reactive,normal,116,success,31.1,0,0
+reactive,normal,117,success,8.8,0,0
+reactive,normal,118,success,15.2,0,0
+reactive,normal,119,success,17.2,0,0
+reactive,normal,120,success,19.1,0,0
+reactive,normal,121,success,11.1,0,0
+reactive,normal,122,success,9.2,0,0
+reactive,normal,123,success,8.6,0,0
+reactive,normal,124,success,11.9,0,0
+reactive,normal,125,success,13.6,0,0
+reactive,normal,126,success,12.9,0,0
+reactive,normal,127,success,7.8,0,0
+reactive,normal,128,success,11.7,0,0
+reactive,normal,129,success,14.7,0,0
+reactive,normal,130,success,14.7,0,0
+reactive,normal,131,success,22.5,0,0
+reactive,normal,132,success,7.8,0,0
+reactive,normal,133,success,8.8,0,0
+reactive,normal,134,success,11.5,0,0
+reactive,normal,135,success,12.5,0,0
+reactive,normal,136,success,13.5,0,0
+reactive,normal,137,success,16.6,0,0
+reactive,normal,138,success,10.2,0,0
+reactive,normal,139,success,13.6,0,0
+reactive,normal,140,success,17.9,0,0
+reactive,normal,141,success,8.6,0,0
+reactive,normal,142,success,14.3,0,0
+reactive,normal,143,success,10.0,0,0
+reactive,normal,144,success,9.4,0,0
+reactive,normal,145,success,7.5,0,0
+reactive,normal,146,success,33.6,0,0
+reactive,normal,147,success,14.4,0,0
+reactive,normal,148,success,14.1,0,0
+reactive,normal,149,success,16.9,0,0
+reactive,normal,150,success,10.8,0,0
+reactive,normal,151,success,11.3,0,0
+reactive,normal,152,failed,60.0,23,0
+reactive,normal,153,success,10.2,0,0
+reactive,normal,154,success,6.8,0,0
+reactive,normal,155,success,14.1,0,0
+reactive,normal,156,success,11.3,0,0
+reactive,normal,157,success,18.7,0,0
+reactive,normal,158,success,13.8,0,0
+reactive,normal,159,success,12.2,0,0
+reactive,normal,160,success,7.9,0,0
+reactive,normal,161,success,12.9,0,0
+reactive,normal,162,success,12.6,0,0
+reactive,normal,163,success,13.1,0,0
+reactive,normal,164,success,10.5,0,0
+reactive,normal,165,success,8.8,0,0
+reactive,normal,166,success,16.5,0,0
+reactive,normal,167,success,9.5,0,0
+reactive,normal,168,success,13.8,0,0
+reactive,normal,169,success,14.5,0,0
+reactive,normal,170,success,10.7,0,0
+reactive,normal,171,success,10.8,0,0
+reactive,normal,172,success,16.4,0,0
+reactive,normal,173,success,8.8,0,0
+reactive,normal,174,success,15.9,0,0
+reactive,normal,175,success,8.4,0,0
+reactive,normal,176,success,13.3,0,0
+reactive,normal,177,success,13.4,0,0
+reactive,normal,178,success,10.6,0,0
+reactive,normal,179,success,8.7,0,0
+reactive,normal,180,success,10.9,0,0
+reactive,normal,181,success,18.6,0,0
+reactive,normal,182,success,17.3,0,0
+reactive,normal,183,success,13.1,0,0
+reactive,normal,184,success,14.4,0,0
+reactive,normal,185,success,12.1,0,0
+reactive,normal,186,success,19.5,0,0
+reactive,normal,187,success,17.5,0,0
+reactive,normal,188,success,8.4,0,0
+reactive,normal,189,success,44.5,9,0
+reactive,normal,190,success,10.4,0,0
+reactive,normal,191,success,8.2,0,0
+reactive,normal,192,success,8.3,0,0
+reactive,normal,193,success,7.3,0,0
+reactive,normal,194,success,11.7,0,0
+reactive,normal,195,success,17.7,0,0
+reactive,normal,196,success,9.2,0,0
+reactive,normal,197,success,12.4,0,0
+reactive,normal,198,success,7.7,0,0
+reactive,normal,199,success,15.0,0,0
+champion,noisy,0,success,10.8,0,0
+champion,noisy,1,success,11.5,0,0
+champion,noisy,2,success,12.6,0,0
+champion,noisy,3,success,9.5,0,0
+champion,noisy,4,success,13.4,0,0
+champion,noisy,5,success,9.7,0,0
+champion,noisy,6,success,7.9,0,0
+champion,noisy,7,success,16.7,0,0
+champion,noisy,8,success,15.7,9,0
+champion,noisy,9,success,9.9,0,0
+champion,noisy,10,success,10.0,0,0
+champion,noisy,11,success,15.7,24,0
+champion,noisy,12,success,7.8,0,0
+champion,noisy,13,success,16.4,10,0
+champion,noisy,14,success,8.1,0,0
+champion,noisy,15,success,19.6,0,0
+champion,noisy,16,success,13.9,0,0
+champion,noisy,17,success,8.5,0,0
+champion,noisy,18,success,11.3,0,0
+champion,noisy,19,success,18.3,0,0
+champion,noisy,20,success,7.4,0,0
+champion,noisy,21,success,18.2,0,0
+champion,noisy,22,success,23.0,0,0
+champion,noisy,23,success,17.6,0,0
+champion,noisy,24,success,13.9,0,0
+champion,noisy,25,success,10.9,0,0
+champion,noisy,26,success,13.8,0,0
+champion,noisy,27,success,10.7,0,0
+champion,noisy,28,success,11.5,10,0
+champion,noisy,29,success,17.3,13,0
+champion,noisy,30,success,13.3,0,0
+champion,noisy,31,success,18.0,0,0
+champion,noisy,32,success,15.1,0,0
+champion,noisy,33,success,12.5,0,0
+champion,noisy,34,success,9.0,0,0
+champion,noisy,35,success,16.0,0,0
+champion,noisy,36,success,7.3,0,0
+champion,noisy,37,success,18.8,0,0
+champion,noisy,38,success,15.7,0,0
+champion,noisy,39,success,18.5,0,0
+champion,noisy,40,success,25.6,37,0
+champion,noisy,41,success,7.9,0,0
+champion,noisy,42,success,14.6,0,0
+champion,noisy,43,success,12.3,0,0
+champion,noisy,44,success,6.9,0,0
+champion,noisy,45,success,16.5,0,0
+champion,noisy,46,success,21.7,0,0
+champion,noisy,47,success,19.1,0,0
+champion,noisy,48,success,13.0,0,0
+champion,noisy,49,success,15.8,0,0
+champion,noisy,50,success,15.1,0,0
+champion,noisy,51,success,10.8,8,0
+champion,noisy,52,success,18.1,18,0
+champion,noisy,53,success,22.0,53,0
+champion,noisy,54,success,9.4,0,0
+champion,noisy,55,success,14.0,0,0
+champion,noisy,56,success,14.5,0,0
+champion,noisy,57,success,11.1,0,0
+champion,noisy,58,success,12.2,0,0
+champion,noisy,59,success,18.9,0,0
+champion,noisy,60,success,10.2,0,0
+champion,noisy,61,success,12.8,0,0
+champion,noisy,62,success,10.6,0,0
+champion,noisy,63,success,10.9,0,0
+champion,noisy,64,success,8.3,0,0
+champion,noisy,65,success,10.9,0,0
+champion,noisy,66,success,9.6,0,0
+champion,noisy,67,success,8.8,18,0
+champion,noisy,68,success,8.4,0,0
+champion,noisy,69,success,11.5,8,0
+champion,noisy,70,success,10.3,0,0
+champion,noisy,71,success,19.9,11,0
+champion,noisy,72,success,9.7,0,0
+champion,noisy,73,success,8.8,0,0
+champion,noisy,74,success,8.9,0,0
+champion,noisy,75,success,16.5,0,0
+champion,noisy,76,success,7.3,0,0
+champion,noisy,77,success,20.8,0,0
+champion,noisy,78,success,9.4,0,0
+champion,noisy,79,success,13.0,0,0
+champion,noisy,80,success,9.3,0,0
+champion,noisy,81,success,10.4,0,0
+champion,noisy,82,success,6.3,0,0
+champion,noisy,83,success,15.9,0,0
+champion,noisy,84,success,15.0,0,0
+champion,noisy,85,success,7.4,0,0
+champion,noisy,86,success,21.0,0,0
+champion,noisy,87,success,11.8,0,0
+champion,noisy,88,success,18.3,0,0
+champion,noisy,89,success,14.5,0,0
+champion,noisy,90,success,8.2,0,0
+champion,noisy,91,success,8.7,0,0
+champion,noisy,92,success,11.6,0,0
+champion,noisy,93,success,13.0,0,0
+champion,noisy,94,success,16.8,8,0
+champion,noisy,95,success,9.6,0,0
+champion,noisy,96,success,10.2,0,0
+champion,noisy,97,success,9.1,0,0
+champion,noisy,98,success,13.4,0,0
+champion,noisy,99,success,18.7,0,0
+champion,noisy,100,success,8.3,0,0
+champion,noisy,101,success,29.7,132,0
+champion,noisy,102,success,19.1,0,0
+champion,noisy,103,success,8.3,0,0
+champion,noisy,104,success,16.0,0,0
+champion,noisy,105,success,18.0,0,0
+champion,noisy,106,success,13.0,0,0
+champion,noisy,107,success,13.3,9,0
+champion,noisy,108,success,10.2,0,0
+champion,noisy,109,success,18.2,0,0
+champion,noisy,110,success,11.4,0,0
+champion,noisy,111,success,37.1,8,0
+champion,noisy,112,success,11.7,0,0
+champion,noisy,113,success,22.4,0,0
+champion,noisy,114,success,18.9,0,0
+champion,noisy,115,success,7.2,0,0
+champion,noisy,116,success,25.3,22,0
+champion,noisy,117,success,8.7,0,0
+champion,noisy,118,success,16.0,0,0
+champion,noisy,119,success,17.4,0,0
+champion,noisy,120,success,19.0,0,0
+champion,noisy,121,success,11.2,0,0
+champion,noisy,122,success,9.6,0,0
+champion,noisy,123,success,8.6,0,0
+champion,noisy,124,success,12.4,8,0
+champion,noisy,125,success,13.7,0,0
+champion,noisy,126,success,14.2,19,0
+champion,noisy,127,success,7.8,0,0
+champion,noisy,128,success,11.6,0,0
+champion,noisy,129,success,15.0,0,0
+champion,noisy,130,success,14.5,0,0
+champion,noisy,131,success,22.1,0,0
+champion,noisy,132,success,8.6,0,0
+champion,noisy,133,success,8.8,0,0
+champion,noisy,134,success,11.7,0,0
+champion,noisy,135,success,12.5,0,0
+champion,noisy,136,success,13.5,11,0
+champion,noisy,137,success,16.5,0,0
+champion,noisy,138,success,10.1,0,0
+champion,noisy,139,success,13.4,0,0
+champion,noisy,140,success,17.8,0,0
+champion,noisy,141,success,8.6,0,0
+champion,noisy,142,success,14.4,0,0
+champion,noisy,143,success,10.0,0,0
+champion,noisy,144,success,9.9,10,0
+champion,noisy,145,success,7.9,0,0
+champion,noisy,146,success,17.9,11,0
+champion,noisy,147,success,14.4,0,0
+champion,noisy,148,success,14.0,0,0
+champion,noisy,149,success,17.1,0,0
+champion,noisy,150,success,10.8,0,0
+champion,noisy,151,success,11.1,0,0
+champion,noisy,152,success,13.6,9,0
+champion,noisy,153,success,10.2,0,0
+champion,noisy,154,success,6.8,0,0
+champion,noisy,155,success,13.8,0,0
+champion,noisy,156,success,11.2,0,0
+champion,noisy,157,success,18.9,0,0
+champion,noisy,158,success,13.7,0,0
+champion,noisy,159,success,14.7,23,0
+champion,noisy,160,success,7.8,0,0
+champion,noisy,161,success,12.8,0,0
+champion,noisy,162,success,12.5,0,0
+champion,noisy,163,success,13.4,0,0
+champion,noisy,164,success,10.4,0,0
+champion,noisy,165,success,8.9,0,0
+champion,noisy,166,success,17.1,0,0
+champion,noisy,167,success,9.5,0,0
+champion,noisy,168,success,13.6,0,0
+champion,noisy,169,success,14.5,0,0
+champion,noisy,170,success,10.7,0,0
+champion,noisy,171,success,10.8,0,0
+champion,noisy,172,success,16.2,0,0
+champion,noisy,173,success,8.8,0,0
+champion,noisy,174,success,18.5,0,0
+champion,noisy,175,success,8.6,0,0
+champion,noisy,176,success,13.2,0,0
+champion,noisy,177,success,15.0,18,0
+champion,noisy,178,success,10.9,6,0
+champion,noisy,179,success,9.9,0,0
+champion,noisy,180,success,11.0,0,0
+champion,noisy,181,success,18.6,0,0
+champion,noisy,182,success,17.2,0,0
+champion,noisy,183,success,15.6,26,0
+champion,noisy,184,success,14.3,0,0
+champion,noisy,185,success,12.0,0,0
+champion,noisy,186,success,22.7,5,0
+champion,noisy,187,success,17.5,0,0
+champion,noisy,188,success,8.3,0,0
+champion,noisy,189,success,15.2,10,0
+champion,noisy,190,success,10.5,0,0
+champion,noisy,191,success,8.2,0,0
+champion,noisy,192,success,8.2,0,0
+champion,noisy,193,success,7.4,0,0
+champion,noisy,194,success,11.7,0,0
+champion,noisy,195,success,17.7,0,0
+champion,noisy,196,success,9.1,0,0
+champion,noisy,197,success,12.3,0,0
+champion,noisy,198,success,7.9,0,0
+champion,noisy,199,success,15.1,0,0
+"champion, no supervisor",noisy,0,success,10.8,0,0
+"champion, no supervisor",noisy,1,success,11.5,0,0
+"champion, no supervisor",noisy,2,success,12.6,0,0
+"champion, no supervisor",noisy,3,success,9.5,0,0
+"champion, no supervisor",noisy,4,success,13.4,0,0
+"champion, no supervisor",noisy,5,success,9.7,0,0
+"champion, no supervisor",noisy,6,success,7.9,0,0
+"champion, no supervisor",noisy,7,success,16.7,0,0
+"champion, no supervisor",noisy,8,success,14.7,0,0
+"champion, no supervisor",noisy,9,success,9.9,0,0
+"champion, no supervisor",noisy,10,success,10.0,0,0
+"champion, no supervisor",noisy,11,success,13.1,0,0
+"champion, no supervisor",noisy,12,success,7.8,0,0
+"champion, no supervisor",noisy,13,success,15.5,0,0
+"champion, no supervisor",noisy,14,success,8.1,0,0
+"champion, no supervisor",noisy,15,success,19.6,0,0
+"champion, no supervisor",noisy,16,success,13.9,0,0
+"champion, no supervisor",noisy,17,success,8.5,0,0
+"champion, no supervisor",noisy,18,success,11.3,0,0
+"champion, no supervisor",noisy,19,success,18.3,0,0
+"champion, no supervisor",noisy,20,success,7.4,0,0
+"champion, no supervisor",noisy,21,success,18.2,0,0
+"champion, no supervisor",noisy,22,success,23.0,0,0
+"champion, no supervisor",noisy,23,success,17.6,0,0
+"champion, no supervisor",noisy,24,success,13.9,0,0
+"champion, no supervisor",noisy,25,success,10.9,0,0
+"champion, no supervisor",noisy,26,success,13.8,0,0
+"champion, no supervisor",noisy,27,success,10.7,0,0
+"champion, no supervisor",noisy,28,success,10.8,0,0
+"champion, no supervisor",noisy,29,success,15.9,0,0
+"champion, no supervisor",noisy,30,success,13.3,0,0
+"champion, no supervisor",noisy,31,success,18.0,0,0
+"champion, no supervisor",noisy,32,success,15.1,0,0
+"champion, no supervisor",noisy,33,success,12.5,0,0
+"champion, no supervisor",noisy,34,success,9.0,0,0
+"champion, no supervisor",noisy,35,success,16.0,0,0
+"champion, no supervisor",noisy,36,success,7.3,0,0
+"champion, no supervisor",noisy,37,success,18.8,0,0
+"champion, no supervisor",noisy,38,success,15.7,0,0
+"champion, no supervisor",noisy,39,success,18.5,0,0
+"champion, no supervisor",noisy,40,success,21.2,0,0
+"champion, no supervisor",noisy,41,success,7.9,0,0
+"champion, no supervisor",noisy,42,success,14.6,0,0
+"champion, no supervisor",noisy,43,success,12.3,0,0
+"champion, no supervisor",noisy,44,success,6.9,0,0
+"champion, no supervisor",noisy,45,success,16.5,0,0
+"champion, no supervisor",noisy,46,success,21.7,0,0
+"champion, no supervisor",noisy,47,success,19.1,0,0
+"champion, no supervisor",noisy,48,success,13.0,0,0
+"champion, no supervisor",noisy,49,success,15.8,0,0
+"champion, no supervisor",noisy,50,success,15.1,0,0
+"champion, no supervisor",noisy,51,success,9.6,0,0
+"champion, no supervisor",noisy,52,success,16.2,0,0
+"champion, no supervisor",noisy,53,crash,39.1,0,0
+"champion, no supervisor",noisy,54,success,9.4,0,0
+"champion, no supervisor",noisy,55,success,14.0,0,0
+"champion, no supervisor",noisy,56,success,14.5,0,0
+"champion, no supervisor",noisy,57,success,11.1,0,0
+"champion, no supervisor",noisy,58,success,12.2,0,0
+"champion, no supervisor",noisy,59,success,18.9,0,0
+"champion, no supervisor",noisy,60,success,10.2,0,0
+"champion, no supervisor",noisy,61,success,12.8,0,0
+"champion, no supervisor",noisy,62,success,10.6,0,0
+"champion, no supervisor",noisy,63,success,10.9,0,0
+"champion, no supervisor",noisy,64,success,8.3,0,0
+"champion, no supervisor",noisy,65,success,10.9,0,0
+"champion, no supervisor",noisy,66,success,9.6,0,0
+"champion, no supervisor",noisy,67,success,6.9,0,0
+"champion, no supervisor",noisy,68,success,8.4,0,0
+"champion, no supervisor",noisy,69,success,10.6,0,0
+"champion, no supervisor",noisy,70,success,10.3,0,0
+"champion, no supervisor",noisy,71,success,18.9,0,0
+"champion, no supervisor",noisy,72,success,9.7,0,0
+"champion, no supervisor",noisy,73,success,8.8,0,0
+"champion, no supervisor",noisy,74,success,8.9,0,0
+"champion, no supervisor",noisy,75,success,16.5,0,0
+"champion, no supervisor",noisy,76,success,7.3,0,0
+"champion, no supervisor",noisy,77,success,20.8,0,0
+"champion, no supervisor",noisy,78,success,9.4,0,0
+"champion, no supervisor",noisy,79,success,13.0,0,0
+"champion, no supervisor",noisy,80,success,9.3,0,0
+"champion, no supervisor",noisy,81,success,10.4,0,0
+"champion, no supervisor",noisy,82,success,6.3,0,0
+"champion, no supervisor",noisy,83,success,15.9,0,0
+"champion, no supervisor",noisy,84,success,15.0,0,0
+"champion, no supervisor",noisy,85,success,7.4,0,0
+"champion, no supervisor",noisy,86,success,21.0,0,0
+"champion, no supervisor",noisy,87,success,11.8,0,0
+"champion, no supervisor",noisy,88,success,18.3,0,0
+"champion, no supervisor",noisy,89,success,14.5,0,0
+"champion, no supervisor",noisy,90,success,8.2,0,0
+"champion, no supervisor",noisy,91,success,8.7,0,0
+"champion, no supervisor",noisy,92,success,11.6,0,0
+"champion, no supervisor",noisy,93,success,13.0,0,0
+"champion, no supervisor",noisy,94,success,15.8,0,0
+"champion, no supervisor",noisy,95,success,9.6,0,0
+"champion, no supervisor",noisy,96,success,10.2,0,0
+"champion, no supervisor",noisy,97,success,9.1,0,0
+"champion, no supervisor",noisy,98,success,13.4,0,0
+"champion, no supervisor",noisy,99,success,18.7,0,0
+"champion, no supervisor",noisy,100,success,8.3,0,0
+"champion, no supervisor",noisy,101,crash,44.6,0,0
+"champion, no supervisor",noisy,102,success,19.1,0,0
+"champion, no supervisor",noisy,103,success,8.3,0,0
+"champion, no supervisor",noisy,104,success,16.0,0,0
+"champion, no supervisor",noisy,105,success,18.0,0,0
+"champion, no supervisor",noisy,106,success,13.0,0,0
+"champion, no supervisor",noisy,107,success,12.4,0,0
+"champion, no supervisor",noisy,108,success,10.2,0,0
+"champion, no supervisor",noisy,109,success,18.2,0,0
+"champion, no supervisor",noisy,110,success,11.4,0,0
+"champion, no supervisor",noisy,111,success,36.2,0,0
+"champion, no supervisor",noisy,112,success,11.7,0,0
+"champion, no supervisor",noisy,113,success,22.4,0,0
+"champion, no supervisor",noisy,114,success,18.9,0,0
+"champion, no supervisor",noisy,115,success,7.2,0,0
+"champion, no supervisor",noisy,116,success,23.0,0,0
+"champion, no supervisor",noisy,117,success,8.7,0,0
+"champion, no supervisor",noisy,118,success,16.0,0,0
+"champion, no supervisor",noisy,119,success,17.4,0,0
+"champion, no supervisor",noisy,120,success,19.0,0,0
+"champion, no supervisor",noisy,121,success,11.2,0,0
+"champion, no supervisor",noisy,122,success,9.6,0,0
+"champion, no supervisor",noisy,123,success,8.6,0,0
+"champion, no supervisor",noisy,124,success,11.5,0,0
+"champion, no supervisor",noisy,125,success,13.7,0,0
+"champion, no supervisor",noisy,126,success,12.2,0,0
+"champion, no supervisor",noisy,127,success,7.8,0,0
+"champion, no supervisor",noisy,128,success,11.6,0,0
+"champion, no supervisor",noisy,129,success,15.0,0,0
+"champion, no supervisor",noisy,130,success,14.5,0,0
+"champion, no supervisor",noisy,131,success,22.1,0,0
+"champion, no supervisor",noisy,132,success,8.6,0,0
+"champion, no supervisor",noisy,133,success,8.8,0,0
+"champion, no supervisor",noisy,134,success,11.7,0,0
+"champion, no supervisor",noisy,135,success,12.5,0,0
+"champion, no supervisor",noisy,136,success,12.3,0,0
+"champion, no supervisor",noisy,137,success,16.5,0,0
+"champion, no supervisor",noisy,138,success,10.1,0,0
+"champion, no supervisor",noisy,139,success,13.4,0,0
+"champion, no supervisor",noisy,140,success,17.8,0,0
+"champion, no supervisor",noisy,141,success,8.6,0,0
+"champion, no supervisor",noisy,142,success,14.4,0,0
+"champion, no supervisor",noisy,143,success,10.0,0,0
+"champion, no supervisor",noisy,144,success,9.1,0,0
+"champion, no supervisor",noisy,145,success,7.9,0,0
+"champion, no supervisor",noisy,146,success,16.9,0,0
+"champion, no supervisor",noisy,147,success,14.4,0,0
+"champion, no supervisor",noisy,148,success,14.0,0,0
+"champion, no supervisor",noisy,149,success,17.1,0,0
+"champion, no supervisor",noisy,150,success,10.8,0,0
+"champion, no supervisor",noisy,151,success,11.1,0,0
+"champion, no supervisor",noisy,152,success,12.6,0,0
+"champion, no supervisor",noisy,153,success,10.2,0,0
+"champion, no supervisor",noisy,154,success,6.8,0,0
+"champion, no supervisor",noisy,155,success,13.8,0,0
+"champion, no supervisor",noisy,156,success,11.2,0,0
+"champion, no supervisor",noisy,157,success,18.9,0,0
+"champion, no supervisor",noisy,158,success,13.7,0,0
+"champion, no supervisor",noisy,159,success,12.1,0,0
+"champion, no supervisor",noisy,160,success,7.8,0,0
+"champion, no supervisor",noisy,161,success,12.8,0,0
+"champion, no supervisor",noisy,162,success,12.5,0,0
+"champion, no supervisor",noisy,163,success,13.4,0,0
+"champion, no supervisor",noisy,164,success,10.4,0,0
+"champion, no supervisor",noisy,165,success,8.9,0,0
+"champion, no supervisor",noisy,166,success,17.1,0,0
+"champion, no supervisor",noisy,167,success,9.5,0,0
+"champion, no supervisor",noisy,168,success,13.6,0,0
+"champion, no supervisor",noisy,169,success,14.5,0,0
+"champion, no supervisor",noisy,170,success,10.7,0,0
+"champion, no supervisor",noisy,171,success,10.8,0,0
+"champion, no supervisor",noisy,172,success,16.2,0,0
+"champion, no supervisor",noisy,173,success,8.8,0,0
+"champion, no supervisor",noisy,174,success,18.5,0,0
+"champion, no supervisor",noisy,175,success,8.6,0,0
+"champion, no supervisor",noisy,176,success,13.2,0,0
+"champion, no supervisor",noisy,177,success,13.0,0,0
+"champion, no supervisor",noisy,178,success,10.4,0,0
+"champion, no supervisor",noisy,179,success,9.9,0,0
+"champion, no supervisor",noisy,180,success,11.0,0,0
+"champion, no supervisor",noisy,181,success,18.6,0,0
+"champion, no supervisor",noisy,182,success,17.2,0,0
+"champion, no supervisor",noisy,183,crash,42.6,0,0
+"champion, no supervisor",noisy,184,success,14.3,0,0
+"champion, no supervisor",noisy,185,success,12.0,0,0
+"champion, no supervisor",noisy,186,success,22.5,0,0
+"champion, no supervisor",noisy,187,success,17.5,0,0
+"champion, no supervisor",noisy,188,success,8.3,0,0
+"champion, no supervisor",noisy,189,success,14.1,0,0
+"champion, no supervisor",noisy,190,success,10.5,0,0
+"champion, no supervisor",noisy,191,success,8.2,0,0
+"champion, no supervisor",noisy,192,success,8.2,0,0
+"champion, no supervisor",noisy,193,success,7.4,0,0
+"champion, no supervisor",noisy,194,success,11.7,0,0
+"champion, no supervisor",noisy,195,success,17.7,0,0
+"champion, no supervisor",noisy,196,success,9.1,0,0
+"champion, no supervisor",noisy,197,success,12.3,0,0
+"champion, no supervisor",noisy,198,success,7.9,0,0
+"champion, no supervisor",noisy,199,success,15.1,0,0
+reactive,noisy,0,success,10.9,0,0
+reactive,noisy,1,success,11.3,0,0
+reactive,noisy,2,success,12.5,0,0
+reactive,noisy,3,success,9.5,0,0
+reactive,noisy,4,success,13.4,0,0
+reactive,noisy,5,success,9.7,0,0
+reactive,noisy,6,success,8.0,0,0
+reactive,noisy,7,success,16.7,0,0
+reactive,noisy,8,success,15.0,0,0
+reactive,noisy,9,success,9.6,0,0
+reactive,noisy,10,success,10.3,0,0
+reactive,noisy,11,success,31.7,0,0
+reactive,noisy,12,success,7.8,0,0
+reactive,noisy,13,success,15.3,0,0
+reactive,noisy,14,success,8.1,0,0
+reactive,noisy,15,success,19.5,0,0
+reactive,noisy,16,success,13.9,0,0
+reactive,noisy,17,success,8.6,0,0
+reactive,noisy,18,success,11.0,0,0
+reactive,noisy,19,success,18.0,0,0
+reactive,noisy,20,success,7.6,0,0
+reactive,noisy,21,success,18.4,0,0
+reactive,noisy,22,success,23.7,0,0
+reactive,noisy,23,success,22.6,0,0
+reactive,noisy,24,success,13.6,0,0
+reactive,noisy,25,success,11.0,0,0
+reactive,noisy,26,success,13.7,0,0
+reactive,noisy,27,success,10.8,0,0
+reactive,noisy,28,success,10.4,0,0
+reactive,noisy,29,success,10.4,0,0
+reactive,noisy,30,success,13.4,0,0
+reactive,noisy,31,success,17.4,0,0
+reactive,noisy,32,success,15.1,0,0
+reactive,noisy,33,success,12.6,0,0
+reactive,noisy,34,success,8.8,0,0
+reactive,noisy,35,success,16.1,0,0
+reactive,noisy,36,success,7.5,0,0
+reactive,noisy,37,success,20.4,0,0
+reactive,noisy,38,success,15.6,0,0
+reactive,noisy,39,success,16.8,0,0
+reactive,noisy,40,success,40.9,10,0
+reactive,noisy,41,success,7.9,0,0
+reactive,noisy,42,success,14.7,0,0
+reactive,noisy,43,success,12.1,0,0
+reactive,noisy,44,success,6.9,0,0
+reactive,noisy,45,success,16.2,0,0
+reactive,noisy,46,success,23.4,0,0
+reactive,noisy,47,success,19.8,0,0
+reactive,noisy,48,success,13.1,0,0
+reactive,noisy,49,success,15.8,0,0
+reactive,noisy,50,success,15.0,0,0
+reactive,noisy,51,success,10.4,0,0
+reactive,noisy,52,success,15.9,0,0
+reactive,noisy,53,success,14.6,0,0
+reactive,noisy,54,success,9.3,0,0
+reactive,noisy,55,success,14.3,0,0
+reactive,noisy,56,success,14.5,0,0
+reactive,noisy,57,success,11.0,0,0
+reactive,noisy,58,success,12.2,0,0
+reactive,noisy,59,success,18.7,0,0
+reactive,noisy,60,success,10.4,0,0
+reactive,noisy,61,success,12.6,0,0
+reactive,noisy,62,success,10.6,0,0
+reactive,noisy,63,success,10.9,0,0
+reactive,noisy,64,success,8.4,0,0
+reactive,noisy,65,success,10.9,0,0
+reactive,noisy,66,success,8.9,0,0
+reactive,noisy,67,success,7.0,0,0
+reactive,noisy,68,success,8.3,0,0
+reactive,noisy,69,success,10.9,0,0
+reactive,noisy,70,success,10.3,0,0
+reactive,noisy,71,success,19.5,0,0
+reactive,noisy,72,success,9.7,0,0
+reactive,noisy,73,success,8.8,0,0
+reactive,noisy,74,success,8.5,0,0
+reactive,noisy,75,success,18.7,0,0
+reactive,noisy,76,success,7.5,0,0
+reactive,noisy,77,success,15.7,0,0
+reactive,noisy,78,success,9.2,0,0
+reactive,noisy,79,success,12.7,0,0
+reactive,noisy,80,success,9.1,0,0
+reactive,noisy,81,success,10.1,0,0
+reactive,noisy,82,success,6.3,0,0
+reactive,noisy,83,success,16.2,0,0
+reactive,noisy,84,success,17.0,0,0
+reactive,noisy,85,success,7.4,0,0
+reactive,noisy,86,success,48.8,0,0
+reactive,noisy,87,success,12.0,0,0
+reactive,noisy,88,success,18.2,0,0
+reactive,noisy,89,success,15.3,0,0
+reactive,noisy,90,success,8.1,0,0
+reactive,noisy,91,success,8.7,0,0
+reactive,noisy,92,success,11.7,0,0
+reactive,noisy,93,success,13.1,0,0
+reactive,noisy,94,success,16.4,0,0
+reactive,noisy,95,success,9.8,0,0
+reactive,noisy,96,success,10.2,0,0
+reactive,noisy,97,success,9.2,0,0
+reactive,noisy,98,success,13.3,0,0
+reactive,noisy,99,success,18.8,0,0
+reactive,noisy,100,success,8.1,0,0
+reactive,noisy,101,failed,60.0,27,0
+reactive,noisy,102,success,19.0,0,0
+reactive,noisy,103,success,8.1,0,0
+reactive,noisy,104,success,15.9,0,0
+reactive,noisy,105,success,19.7,0,0
+reactive,noisy,106,success,12.7,0,0
+reactive,noisy,107,success,12.6,0,0
+reactive,noisy,108,success,10.1,0,0
+reactive,noisy,109,success,18.2,0,0
+reactive,noisy,110,success,11.2,0,0
+reactive,noisy,111,success,45.9,0,0
+reactive,noisy,112,success,11.6,0,0
+reactive,noisy,113,success,23.1,0,0
+reactive,noisy,114,success,18.8,0,0
+reactive,noisy,115,success,7.4,0,0
+reactive,noisy,116,success,48.3,2,0
+reactive,noisy,117,success,8.8,0,0
+reactive,noisy,118,success,15.2,0,0
+reactive,noisy,119,success,17.2,0,0
+reactive,noisy,120,success,19.2,0,0
+reactive,noisy,121,success,11.1,0,0
+reactive,noisy,122,success,9.2,0,0
+reactive,noisy,123,success,8.6,0,0
+reactive,noisy,124,success,11.9,0,0
+reactive,noisy,125,success,13.6,0,0
+reactive,noisy,126,success,12.9,0,0
+reactive,noisy,127,success,7.8,0,0
+reactive,noisy,128,success,11.7,0,0
+reactive,noisy,129,success,14.7,0,0
+reactive,noisy,130,success,14.7,0,0
+reactive,noisy,131,success,22.5,0,0
+reactive,noisy,132,success,7.8,0,0
+reactive,noisy,133,success,8.8,0,0
+reactive,noisy,134,success,11.5,0,0
+reactive,noisy,135,success,12.5,0,0
+reactive,noisy,136,success,13.5,0,0
+reactive,noisy,137,success,16.6,0,0
+reactive,noisy,138,success,10.2,0,0
+reactive,noisy,139,success,13.5,0,0
+reactive,noisy,140,success,17.9,0,0
+reactive,noisy,141,success,8.6,0,0
+reactive,noisy,142,success,14.3,0,0
+reactive,noisy,143,success,10.0,0,0
+reactive,noisy,144,success,9.5,0,0
+reactive,noisy,145,success,7.5,0,0
+reactive,noisy,146,success,33.0,0,0
+reactive,noisy,147,success,14.4,0,0
+reactive,noisy,148,success,14.2,0,0
+reactive,noisy,149,success,16.9,0,0
+reactive,noisy,150,success,10.8,0,0
+reactive,noisy,151,success,11.2,0,0
+reactive,noisy,152,success,29.5,0,0
+reactive,noisy,153,success,10.2,0,0
+reactive,noisy,154,success,6.8,0,0
+reactive,noisy,155,success,14.1,0,0
+reactive,noisy,156,success,11.3,0,0
+reactive,noisy,157,success,18.7,0,0
+reactive,noisy,158,success,13.8,0,0
+reactive,noisy,159,success,12.3,0,0
+reactive,noisy,160,success,7.9,0,0
+reactive,noisy,161,success,12.9,0,0
+reactive,noisy,162,success,12.6,0,0
+reactive,noisy,163,success,13.1,0,0
+reactive,noisy,164,success,10.5,0,0
+reactive,noisy,165,success,8.8,0,0
+reactive,noisy,166,success,16.5,0,0
+reactive,noisy,167,success,9.5,0,0
+reactive,noisy,168,success,13.7,0,0
+reactive,noisy,169,success,14.5,0,0
+reactive,noisy,170,success,10.7,0,0
+reactive,noisy,171,success,10.8,0,0
+reactive,noisy,172,success,16.4,0,0
+reactive,noisy,173,success,8.8,0,0
+reactive,noisy,174,success,15.9,0,0
+reactive,noisy,175,success,8.4,0,0
+reactive,noisy,176,success,13.3,0,0
+reactive,noisy,177,success,13.4,0,0
+reactive,noisy,178,success,10.6,0,0
+reactive,noisy,179,success,8.7,0,0
+reactive,noisy,180,success,10.9,0,0
+reactive,noisy,181,success,18.6,0,0
+reactive,noisy,182,success,17.3,0,0
+reactive,noisy,183,success,13.0,0,0
+reactive,noisy,184,success,14.4,0,0
+reactive,noisy,185,success,12.1,0,0
+reactive,noisy,186,success,19.6,0,0
+reactive,noisy,187,success,17.5,0,0
+reactive,noisy,188,success,8.4,0,0
+reactive,noisy,189,success,19.1,0,0
+reactive,noisy,190,success,10.4,0,0
+reactive,noisy,191,success,8.2,0,0
+reactive,noisy,192,success,8.3,0,0
+reactive,noisy,193,success,7.3,0,0
+reactive,noisy,194,success,11.7,0,0
+reactive,noisy,195,success,17.7,0,0
+reactive,noisy,196,success,9.2,0,0
+reactive,noisy,197,success,12.4,0,0
+reactive,noisy,198,success,7.7,0,0
+reactive,noisy,199,success,15.0,0,0
+champion,crowded,0,success,10.8,0,0
+champion,crowded,1,success,11.5,0,0
+champion,crowded,2,success,12.6,0,0
+champion,crowded,3,success,9.5,0,0
+champion,crowded,4,success,13.5,0,0
+champion,crowded,5,success,10.6,9,0
+champion,crowded,6,success,7.9,0,0
+champion,crowded,7,success,16.7,0,0
+champion,crowded,8,success,15.7,7,0
+champion,crowded,9,success,9.8,0,0
+champion,crowded,10,success,10.2,0,0
+champion,crowded,11,success,16.5,29,0
+champion,crowded,12,success,7.9,0,0
+champion,crowded,13,success,16.7,8,0
+champion,crowded,14,success,8.1,0,0
+champion,crowded,15,success,19.8,0,0
+champion,crowded,16,success,14.2,0,0
+champion,crowded,17,success,8.5,0,0
+champion,crowded,18,success,13.4,14,0
+champion,crowded,19,success,19.5,7,0
+champion,crowded,20,success,7.6,0,0
+champion,crowded,21,success,18.5,3,0
+champion,crowded,22,success,23.2,0,0
+champion,crowded,23,success,17.7,0,0
+champion,crowded,24,success,13.9,0,0
+champion,crowded,25,success,10.8,0,0
+champion,crowded,26,success,14.6,0,0
+champion,crowded,27,success,10.8,0,0
+champion,crowded,28,success,10.7,0,0
+champion,crowded,29,success,11.1,6,0
+champion,crowded,30,success,13.4,0,0
+champion,crowded,31,success,17.7,0,0
+champion,crowded,32,success,15.1,0,0
+champion,crowded,33,success,12.4,0,0
+champion,crowded,34,success,8.8,0,0
+champion,crowded,35,success,18.3,18,0
+champion,crowded,36,success,7.3,0,0
+champion,crowded,37,success,18.8,0,0
+champion,crowded,38,success,15.7,0,0
+champion,crowded,39,success,16.3,0,0
+champion,crowded,40,success,52.4,15,0
+champion,crowded,41,success,7.9,0,0
+champion,crowded,42,success,15.0,0,0
+champion,crowded,43,success,12.2,0,0
+champion,crowded,44,success,6.8,0,0
+champion,crowded,45,success,17.3,0,0
+champion,crowded,46,success,21.4,0,0
+champion,crowded,47,success,20.0,0,0
+champion,crowded,48,success,13.2,0,0
+champion,crowded,49,success,16.0,0,0
+champion,crowded,50,success,15.2,0,0
+champion,crowded,51,success,12.7,29,0
+champion,crowded,52,success,17.3,18,0
+champion,crowded,53,success,17.6,6,0
+champion,crowded,54,success,9.3,0,0
+champion,crowded,55,success,16.6,8,0
+champion,crowded,56,success,14.9,0,0
+champion,crowded,57,success,11.2,0,0
+champion,crowded,58,success,12.2,0,0
+champion,crowded,59,success,19.0,0,0
+champion,crowded,60,success,10.2,0,0
+champion,crowded,61,success,12.8,0,0
+champion,crowded,62,success,10.6,0,0
+champion,crowded,63,success,10.8,0,0
+champion,crowded,64,success,8.3,0,0
+champion,crowded,65,success,10.8,0,0
+champion,crowded,66,success,9.6,0,0
+champion,crowded,67,success,7.8,9,0
+champion,crowded,68,success,8.4,0,0
+champion,crowded,69,success,10.7,0,0
+champion,crowded,70,success,10.7,0,0
+champion,crowded,71,success,21.2,23,0
+champion,crowded,72,success,9.7,0,0
+champion,crowded,73,success,9.5,6,0
+champion,crowded,74,success,8.6,0,0
+champion,crowded,75,success,16.6,0,0
+champion,crowded,76,success,7.4,0,0
+champion,crowded,77,success,46.0,7,0
+champion,crowded,78,success,9.5,0,0
+champion,crowded,79,success,12.9,0,0
+champion,crowded,80,success,8.8,0,0
+champion,crowded,81,success,10.2,0,0
+champion,crowded,82,success,6.3,0,0
+champion,crowded,83,success,15.8,0,0
+champion,crowded,84,success,16.7,18,0
+champion,crowded,85,success,7.3,0,0
+champion,crowded,86,success,21.2,0,0
+champion,crowded,87,success,12.1,6,0
+champion,crowded,88,success,18.4,0,0
+champion,crowded,89,failed,60.0,133,0
+champion,crowded,90,success,7.9,0,0
+champion,crowded,91,success,8.7,0,0
+champion,crowded,92,success,11.8,0,0
+champion,crowded,93,success,49.0,97,0
+champion,crowded,94,success,16.4,8,0
+champion,crowded,95,success,9.6,0,0
+champion,crowded,96,success,10.2,0,0
+champion,crowded,97,success,9.0,0,0
+champion,crowded,98,success,13.4,0,0
+champion,crowded,99,success,20.6,10,0
+champion,crowded,100,success,8.2,0,0
+champion,crowded,101,failed,60.0,203,0
+champion,crowded,102,success,30.8,0,0
+champion,crowded,103,success,8.2,0,0
+champion,crowded,104,success,16.0,0,0
+champion,crowded,105,success,19.0,0,0
+champion,crowded,106,success,12.9,0,0
+champion,crowded,107,success,26.7,9,0
+champion,crowded,108,success,10.3,0,0
+champion,crowded,109,success,18.4,0,0
+champion,crowded,110,success,37.5,0,0
+champion,crowded,111,success,38.8,6,0
+champion,crowded,112,success,11.5,0,0
+champion,crowded,113,success,22.4,0,0
+champion,crowded,114,success,19.1,0,0
+champion,crowded,115,success,8.4,6,0
+champion,crowded,116,success,32.7,0,0
+champion,crowded,117,success,8.6,0,0
+champion,crowded,118,success,16.0,0,0
+champion,crowded,119,success,17.3,0,0
+champion,crowded,120,failed,55.7,309,0
+champion,crowded,121,success,14.6,23,0
+champion,crowded,122,success,9.5,0,0
+champion,crowded,123,success,8.8,0,0
+champion,crowded,124,success,11.9,5,0
+champion,crowded,125,success,17.1,23,0
+champion,crowded,126,success,14.1,12,0
+champion,crowded,127,success,22.8,77,0
+champion,crowded,128,success,11.6,0,0
+champion,crowded,129,failed,55.6,335,0
+champion,crowded,130,success,15.3,0,0
+champion,crowded,131,success,22.5,0,0
+champion,crowded,132,success,8.4,0,0
+champion,crowded,133,success,8.9,0,0
+champion,crowded,134,success,11.7,0,0
+champion,crowded,135,success,12.6,0,0
+champion,crowded,136,success,13.0,6,0
+champion,crowded,137,success,17.3,0,0
+champion,crowded,138,success,10.1,0,0
+champion,crowded,139,success,13.4,0,0
+champion,crowded,140,success,19.8,9,0
+champion,crowded,141,success,9.7,9,0
+champion,crowded,142,failed,46.3,269,0
+champion,crowded,143,success,10.0,0,0
+champion,crowded,144,success,11.4,0,0
+champion,crowded,145,success,7.7,0,0
+champion,crowded,146,success,16.6,0,0
+champion,crowded,147,success,14.4,0,0
+champion,crowded,148,success,24.0,21,0
+champion,crowded,149,success,19.2,8,0
+champion,crowded,150,success,11.0,0,0
+champion,crowded,151,success,10.9,0,0
+champion,crowded,152,success,12.8,0,0
+champion,crowded,153,success,10.2,0,0
+champion,crowded,154,success,6.8,0,0
+champion,crowded,155,success,15.0,0,0
+champion,crowded,156,success,11.2,0,0
+champion,crowded,157,success,19.6,0,0
+champion,crowded,158,success,14.1,0,0
+champion,crowded,159,success,13.4,15,0
+champion,crowded,160,success,7.7,0,0
+champion,crowded,161,success,12.8,0,0
+champion,crowded,162,success,12.7,0,0
+champion,crowded,163,success,14.2,0,0
+champion,crowded,164,success,10.5,0,0
+champion,crowded,165,success,8.8,0,0
+champion,crowded,166,success,17.0,0,0
+champion,crowded,167,success,9.5,0,0
+champion,crowded,168,success,13.7,0,0
+champion,crowded,169,success,14.8,0,0
+champion,crowded,170,success,10.7,0,0
+champion,crowded,171,success,11.0,0,0
+champion,crowded,172,success,18.9,11,0
+champion,crowded,173,success,9.0,3,0
+champion,crowded,174,success,19.7,8,0
+champion,crowded,175,success,8.6,0,0
+champion,crowded,176,success,15.2,7,0
+champion,crowded,177,success,13.5,5,0
+champion,crowded,178,success,14.3,21,0
+champion,crowded,179,success,8.8,0,0
+champion,crowded,180,success,11.0,0,0
+champion,crowded,181,success,20.6,8,0
+champion,crowded,182,success,17.3,0,0
+champion,crowded,183,success,38.3,75,0
+champion,crowded,184,success,14.5,0,0
+champion,crowded,185,success,12.1,0,0
+champion,crowded,186,success,16.7,0,0
+champion,crowded,187,success,17.6,0,0
+champion,crowded,188,success,8.3,0,0
+champion,crowded,189,success,15.2,10,0
+champion,crowded,190,success,10.5,0,0
+champion,crowded,191,success,8.2,0,0
+champion,crowded,192,success,8.2,0,0
+champion,crowded,193,success,7.4,0,0
+champion,crowded,194,success,15.6,11,0
+champion,crowded,195,success,17.9,0,0
+champion,crowded,196,success,10.0,7,0
+champion,crowded,197,success,12.4,0,0
+champion,crowded,198,success,7.8,0,0
+champion,crowded,199,success,15.1,0,0
+"champion, no supervisor",crowded,0,success,10.8,0,0
+"champion, no supervisor",crowded,1,success,11.5,0,0
+"champion, no supervisor",crowded,2,success,12.6,0,0
+"champion, no supervisor",crowded,3,success,9.5,0,0
+"champion, no supervisor",crowded,4,success,13.5,0,0
+"champion, no supervisor",crowded,5,success,9.7,0,0
+"champion, no supervisor",crowded,6,success,7.9,0,0
+"champion, no supervisor",crowded,7,success,16.7,0,0
+"champion, no supervisor",crowded,8,success,14.8,0,0
+"champion, no supervisor",crowded,9,success,9.8,0,0
+"champion, no supervisor",crowded,10,success,10.2,0,0
+"champion, no supervisor",crowded,11,crash,43.0,0,0
+"champion, no supervisor",crowded,12,success,7.9,0,0
+"champion, no supervisor",crowded,13,success,16.0,0,0
+"champion, no supervisor",crowded,14,success,8.1,0,0
+"champion, no supervisor",crowded,15,success,19.8,0,0
+"champion, no supervisor",crowded,16,success,14.2,0,0
+"champion, no supervisor",crowded,17,success,8.5,0,0
+"champion, no supervisor",crowded,18,success,11.7,0,0
+"champion, no supervisor",crowded,19,success,18.7,0,0
+"champion, no supervisor",crowded,20,success,7.6,0,0
+"champion, no supervisor",crowded,21,success,18.4,0,0
+"champion, no supervisor",crowded,22,success,23.2,0,0
+"champion, no supervisor",crowded,23,success,17.7,0,0
+"champion, no supervisor",crowded,24,success,13.9,0,0
+"champion, no supervisor",crowded,25,success,10.8,0,0
+"champion, no supervisor",crowded,26,success,14.6,0,0
+"champion, no supervisor",crowded,27,success,10.8,0,0
+"champion, no supervisor",crowded,28,success,10.7,0,0
+"champion, no supervisor",crowded,29,success,10.4,0,0
+"champion, no supervisor",crowded,30,success,13.4,0,0
+"champion, no supervisor",crowded,31,success,17.7,0,0
+"champion, no supervisor",crowded,32,success,15.1,0,0
+"champion, no supervisor",crowded,33,success,12.4,0,0
+"champion, no supervisor",crowded,34,success,8.8,0,0
+"champion, no supervisor",crowded,35,success,16.5,0,0
+"champion, no supervisor",crowded,36,success,7.3,0,0
+"champion, no supervisor",crowded,37,success,18.8,0,0
+"champion, no supervisor",crowded,38,success,15.7,0,0
+"champion, no supervisor",crowded,39,success,16.3,0,0
+"champion, no supervisor",crowded,40,success,50.6,0,0
+"champion, no supervisor",crowded,41,success,7.9,0,0
+"champion, no supervisor",crowded,42,success,15.0,0,0
+"champion, no supervisor",crowded,43,success,12.2,0,0
+"champion, no supervisor",crowded,44,success,6.8,0,0
+"champion, no supervisor",crowded,45,success,17.3,0,0
+"champion, no supervisor",crowded,46,success,21.4,0,0
+"champion, no supervisor",crowded,47,success,20.0,0,0
+"champion, no supervisor",crowded,48,success,13.2,0,0
+"champion, no supervisor",crowded,49,success,16.0,0,0
+"champion, no supervisor",crowded,50,success,15.2,0,0
+"champion, no supervisor",crowded,51,success,9.6,0,0
+"champion, no supervisor",crowded,52,success,15.3,0,0
+"champion, no supervisor",crowded,53,success,16.9,0,0
+"champion, no supervisor",crowded,54,success,9.3,0,0
+"champion, no supervisor",crowded,55,success,15.7,0,0
+"champion, no supervisor",crowded,56,success,14.9,0,0
+"champion, no supervisor",crowded,57,success,11.2,0,0
+"champion, no supervisor",crowded,58,success,12.2,0,0
+"champion, no supervisor",crowded,59,success,19.0,0,0
+"champion, no supervisor",crowded,60,success,10.2,0,0
+"champion, no supervisor",crowded,61,success,12.8,0,0
+"champion, no supervisor",crowded,62,success,10.6,0,0
+"champion, no supervisor",crowded,63,success,10.8,0,0
+"champion, no supervisor",crowded,64,success,8.3,0,0
+"champion, no supervisor",crowded,65,success,10.8,0,0
+"champion, no supervisor",crowded,66,success,9.6,0,0
+"champion, no supervisor",crowded,67,success,6.9,0,0
+"champion, no supervisor",crowded,68,success,8.4,0,0
+"champion, no supervisor",crowded,69,success,10.7,0,0
+"champion, no supervisor",crowded,70,success,10.7,0,0
+"champion, no supervisor",crowded,71,crash,49.8,0,0
+"champion, no supervisor",crowded,72,success,9.7,0,0
+"champion, no supervisor",crowded,73,success,8.9,0,0
+"champion, no supervisor",crowded,74,success,8.6,0,0
+"champion, no supervisor",crowded,75,success,16.6,0,0
+"champion, no supervisor",crowded,76,success,7.4,0,0
+"champion, no supervisor",crowded,77,success,45.3,0,0
+"champion, no supervisor",crowded,78,success,9.5,0,0
+"champion, no supervisor",crowded,79,success,12.9,0,0
+"champion, no supervisor",crowded,80,success,8.8,0,0
+"champion, no supervisor",crowded,81,success,10.2,0,0
+"champion, no supervisor",crowded,82,success,6.3,0,0
+"champion, no supervisor",crowded,83,success,15.8,0,0
+"champion, no supervisor",crowded,84,success,14.6,0,0
+"champion, no supervisor",crowded,85,success,7.3,0,0
+"champion, no supervisor",crowded,86,success,21.2,0,0
+"champion, no supervisor",crowded,87,success,11.5,0,0
+"champion, no supervisor",crowded,88,success,18.4,0,0
+"champion, no supervisor",crowded,89,success,14.7,0,0
+"champion, no supervisor",crowded,90,success,7.9,0,0
+"champion, no supervisor",crowded,91,success,8.7,0,0
+"champion, no supervisor",crowded,92,success,11.8,0,0
+"champion, no supervisor",crowded,93,crash,46.8,0,0
+"champion, no supervisor",crowded,94,success,15.5,0,0
+"champion, no supervisor",crowded,95,success,9.6,0,0
+"champion, no supervisor",crowded,96,success,10.2,0,0
+"champion, no supervisor",crowded,97,success,9.0,0,0
+"champion, no supervisor",crowded,98,success,13.4,0,0
+"champion, no supervisor",crowded,99,success,19.3,0,0
+"champion, no supervisor",crowded,100,success,8.2,0,0
+"champion, no supervisor",crowded,101,crash,44.6,0,0
+"champion, no supervisor",crowded,102,success,30.8,0,0
+"champion, no supervisor",crowded,103,success,8.2,0,0
+"champion, no supervisor",crowded,104,success,16.0,0,0
+"champion, no supervisor",crowded,105,success,19.0,0,0
+"champion, no supervisor",crowded,106,success,12.9,0,0
+"champion, no supervisor",crowded,107,success,25.8,0,0
+"champion, no supervisor",crowded,108,success,10.3,0,0
+"champion, no supervisor",crowded,109,success,18.4,0,0
+"champion, no supervisor",crowded,110,success,37.5,0,0
+"champion, no supervisor",crowded,111,success,38.2,0,0
+"champion, no supervisor",crowded,112,success,11.5,0,0
+"champion, no supervisor",crowded,113,success,22.4,0,0
+"champion, no supervisor",crowded,114,success,19.1,0,0
+"champion, no supervisor",crowded,115,success,7.8,0,0
+"champion, no supervisor",crowded,116,success,32.7,0,0
+"champion, no supervisor",crowded,117,success,8.6,0,0
+"champion, no supervisor",crowded,118,success,16.0,0,0
+"champion, no supervisor",crowded,119,success,17.3,0,0
+"champion, no supervisor",crowded,120,crash,44.6,0,0
+"champion, no supervisor",crowded,121,success,11.9,0,0
+"champion, no supervisor",crowded,122,success,9.5,0,0
+"champion, no supervisor",crowded,123,success,8.8,0,0
+"champion, no supervisor",crowded,124,success,11.5,0,0
+"champion, no supervisor",crowded,125,success,14.8,0,0
+"champion, no supervisor",crowded,126,success,13.1,0,0
+"champion, no supervisor",crowded,127,crash,37.9,0,0
+"champion, no supervisor",crowded,128,success,11.6,0,0
+"champion, no supervisor",crowded,129,crash,42.6,0,0
+"champion, no supervisor",crowded,130,success,15.3,0,0
+"champion, no supervisor",crowded,131,success,22.5,0,0
+"champion, no supervisor",crowded,132,success,8.4,0,0
+"champion, no supervisor",crowded,133,success,8.9,0,0
+"champion, no supervisor",crowded,134,success,11.7,0,0
+"champion, no supervisor",crowded,135,success,12.6,0,0
+"champion, no supervisor",crowded,136,success,12.3,0,0
+"champion, no supervisor",crowded,137,success,17.3,0,0
+"champion, no supervisor",crowded,138,success,10.1,0,0
+"champion, no supervisor",crowded,139,success,13.4,0,0
+"champion, no supervisor",crowded,140,success,18.8,0,0
+"champion, no supervisor",crowded,141,success,8.6,0,0
+"champion, no supervisor",crowded,142,success,14.2,0,0
+"champion, no supervisor",crowded,143,success,10.0,0,0
+"champion, no supervisor",crowded,144,success,11.4,0,0
+"champion, no supervisor",crowded,145,success,7.7,0,0
+"champion, no supervisor",crowded,146,success,16.6,0,0
+"champion, no supervisor",crowded,147,success,14.4,0,0
+"champion, no supervisor",crowded,148,success,21.6,0,0
+"champion, no supervisor",crowded,149,success,18.4,0,0
+"champion, no supervisor",crowded,150,success,11.0,0,0
+"champion, no supervisor",crowded,151,success,10.9,0,0
+"champion, no supervisor",crowded,152,success,12.8,0,0
+"champion, no supervisor",crowded,153,success,10.2,0,0
+"champion, no supervisor",crowded,154,success,6.8,0,0
+"champion, no supervisor",crowded,155,success,15.0,0,0
+"champion, no supervisor",crowded,156,success,11.2,0,0
+"champion, no supervisor",crowded,157,success,19.6,0,0
+"champion, no supervisor",crowded,158,success,14.1,0,0
+"champion, no supervisor",crowded,159,success,11.8,0,0
+"champion, no supervisor",crowded,160,success,7.7,0,0
+"champion, no supervisor",crowded,161,success,12.8,0,0
+"champion, no supervisor",crowded,162,success,12.7,0,0
+"champion, no supervisor",crowded,163,success,14.2,0,0
+"champion, no supervisor",crowded,164,success,10.5,0,0
+"champion, no supervisor",crowded,165,success,8.8,0,0
+"champion, no supervisor",crowded,166,success,17.0,0,0
+"champion, no supervisor",crowded,167,success,9.5,0,0
+"champion, no supervisor",crowded,168,success,13.7,0,0
+"champion, no supervisor",crowded,169,success,14.8,0,0
+"champion, no supervisor",crowded,170,success,10.7,0,0
+"champion, no supervisor",crowded,171,success,11.0,0,0
+"champion, no supervisor",crowded,172,success,17.5,0,0
+"champion, no supervisor",crowded,173,success,8.9,0,0
+"champion, no supervisor",crowded,174,success,19.1,0,0
+"champion, no supervisor",crowded,175,success,8.6,0,0
+"champion, no supervisor",crowded,176,success,14.3,0,0
+"champion, no supervisor",crowded,177,success,13.1,0,0
+"champion, no supervisor",crowded,178,crash,40.2,0,0
+"champion, no supervisor",crowded,179,success,8.8,0,0
+"champion, no supervisor",crowded,180,success,11.0,0,0
+"champion, no supervisor",crowded,181,success,19.8,0,0
+"champion, no supervisor",crowded,182,success,17.3,0,0
+"champion, no supervisor",crowded,183,crash,43.5,0,0
+"champion, no supervisor",crowded,184,success,14.5,0,0
+"champion, no supervisor",crowded,185,success,12.1,0,0
+"champion, no supervisor",crowded,186,success,16.7,0,0
+"champion, no supervisor",crowded,187,success,17.6,0,0
+"champion, no supervisor",crowded,188,success,8.3,0,0
+"champion, no supervisor",crowded,189,success,14.0,0,0
+"champion, no supervisor",crowded,190,success,10.5,0,0
+"champion, no supervisor",crowded,191,success,8.2,0,0
+"champion, no supervisor",crowded,192,success,8.2,0,0
+"champion, no supervisor",crowded,193,success,7.4,0,0
+"champion, no supervisor",crowded,194,crash,44.7,0,0
+"champion, no supervisor",crowded,195,success,17.9,0,0
+"champion, no supervisor",crowded,196,success,9.2,0,0
+"champion, no supervisor",crowded,197,success,12.4,0,0
+"champion, no supervisor",crowded,198,success,7.8,0,0
+"champion, no supervisor",crowded,199,success,15.1,0,0
+reactive,crowded,0,success,10.9,0,0
+reactive,crowded,1,success,11.3,0,0
+reactive,crowded,2,success,13.2,0,0
+reactive,crowded,3,success,9.5,0,0
+reactive,crowded,4,success,13.4,0,0
+reactive,crowded,5,success,13.3,0,0
+reactive,crowded,6,success,8.0,0,0
+reactive,crowded,7,success,16.7,0,0
+reactive,crowded,8,success,15.0,0,0
+reactive,crowded,9,success,9.6,0,0
+reactive,crowded,10,success,10.7,0,0
+reactive,crowded,11,failed,60.0,0,0
+reactive,crowded,12,success,7.8,0,0
+reactive,crowded,13,success,15.7,0,0
+reactive,crowded,14,success,8.1,0,0
+reactive,crowded,15,success,20.0,0,0
+reactive,crowded,16,success,14.4,0,0
+reactive,crowded,17,success,8.6,0,0
+reactive,crowded,18,success,12.9,0,0
+reactive,crowded,19,success,18.4,0,0
+reactive,crowded,20,success,7.6,0,0
+reactive,crowded,21,success,18.4,0,0
+reactive,crowded,22,success,23.6,0,0
+reactive,crowded,23,success,19.4,0,0
+reactive,crowded,24,success,13.6,0,0
+reactive,crowded,25,success,11.0,0,0
+reactive,crowded,26,success,13.7,0,0
+reactive,crowded,27,success,10.8,0,0
+reactive,crowded,28,success,10.4,0,0
+reactive,crowded,29,success,10.4,0,0
+reactive,crowded,30,success,13.4,0,0
+reactive,crowded,31,success,17.6,0,0
+reactive,crowded,32,success,15.1,0,0
+reactive,crowded,33,success,35.1,0,0
+reactive,crowded,34,success,8.8,0,0
+reactive,crowded,35,success,20.1,0,0
+reactive,crowded,36,success,7.5,0,0
+reactive,crowded,37,success,20.5,0,0
+reactive,crowded,38,success,15.6,0,0
+reactive,crowded,39,success,17.2,0,0
+reactive,crowded,40,failed,60.0,0,0
+reactive,crowded,41,success,7.9,0,0
+reactive,crowded,42,failed,60.0,0,0
+reactive,crowded,43,success,12.1,0,0
+reactive,crowded,44,success,6.9,0,0
+reactive,crowded,45,success,17.8,0,0
+reactive,crowded,46,success,23.8,0,0
+reactive,crowded,47,success,21.3,0,0
+reactive,crowded,48,success,13.1,0,0
+reactive,crowded,49,success,16.0,0,0
+reactive,crowded,50,success,15.3,0,0
+reactive,crowded,51,success,10.5,0,0
+reactive,crowded,52,success,17.4,0,0
+reactive,crowded,53,success,17.6,0,0
+reactive,crowded,54,success,9.3,0,0
+reactive,crowded,55,success,16.6,0,0
+reactive,crowded,56,success,15.1,0,0
+reactive,crowded,57,success,11.0,0,0
+reactive,crowded,58,success,13.8,0,0
+reactive,crowded,59,success,18.7,0,0
+reactive,crowded,60,success,10.3,0,0
+reactive,crowded,61,success,12.6,0,0
+reactive,crowded,62,success,10.8,0,0
+reactive,crowded,63,success,10.9,0,0
+reactive,crowded,64,success,8.4,0,0
+reactive,crowded,65,success,10.7,0,0
+reactive,crowded,66,success,8.9,0,0
+reactive,crowded,67,success,7.0,0,0
+reactive,crowded,68,success,8.3,0,0
+reactive,crowded,69,success,10.9,0,0
+reactive,crowded,70,success,11.1,0,0
+reactive,crowded,71,success,19.6,0,0
+reactive,crowded,72,success,9.7,0,0
+reactive,crowded,73,success,9.4,0,0
+reactive,crowded,74,success,8.5,0,0
+reactive,crowded,75,success,18.7,0,0
+reactive,crowded,76,success,7.5,0,0
+reactive,crowded,77,success,15.6,0,0
+reactive,crowded,78,success,9.2,0,0
+reactive,crowded,79,success,12.7,0,0
+reactive,crowded,80,success,9.2,0,0
+reactive,crowded,81,success,10.1,0,0
+reactive,crowded,82,success,6.3,0,0
+reactive,crowded,83,success,16.2,0,0
+reactive,crowded,84,success,17.0,0,0
+reactive,crowded,85,success,7.4,0,0
+reactive,crowded,86,success,27.0,0,0
+reactive,crowded,87,success,12.1,0,0
+reactive,crowded,88,success,18.3,0,0
+reactive,crowded,89,failed,60.0,6,0
+reactive,crowded,90,success,8.1,0,0
+reactive,crowded,91,success,8.7,0,0
+reactive,crowded,92,success,11.7,0,0
+reactive,crowded,93,success,16.1,0,0
+reactive,crowded,94,success,30.3,12,0
+reactive,crowded,95,success,9.8,0,0
+reactive,crowded,96,success,10.4,0,0
+reactive,crowded,97,success,9.2,0,0
+reactive,crowded,98,success,13.3,0,0
+reactive,crowded,99,success,19.9,0,0
+reactive,crowded,100,success,8.2,0,0
+reactive,crowded,101,failed,60.0,12,0
+reactive,crowded,102,success,28.4,0,0
+reactive,crowded,103,success,8.0,0,0
+reactive,crowded,104,success,16.0,0,0
+reactive,crowded,105,success,19.1,0,0
+reactive,crowded,106,success,12.9,0,0
+reactive,crowded,107,success,12.7,0,0
+reactive,crowded,108,success,10.1,0,0
+reactive,crowded,109,success,18.3,0,0
+reactive,crowded,110,success,11.3,0,0
+reactive,crowded,111,failed,60.0,15,0
+reactive,crowded,112,success,11.6,0,0
+reactive,crowded,113,success,23.0,0,0
+reactive,crowded,114,success,19.3,0,0
+reactive,crowded,115,success,8.1,0,0
+reactive,crowded,116,success,31.1,0,0
+reactive,crowded,117,success,8.8,0,0
+reactive,crowded,118,success,15.2,0,0
+reactive,crowded,119,success,17.2,0,0
+reactive,crowded,120,success,22.6,0,0
+reactive,crowded,121,success,11.6,0,0
+reactive,crowded,122,success,9.2,0,0
+reactive,crowded,123,success,8.6,0,0
+reactive,crowded,124,success,11.9,0,0
+reactive,crowded,125,success,17.2,0,0
+reactive,crowded,126,success,17.0,0,0
+reactive,crowded,127,success,9.2,0,0
+reactive,crowded,128,success,11.7,0,0
+reactive,crowded,129,failed,60.0,0,0
+reactive,crowded,130,success,15.9,0,0
+reactive,crowded,131,success,23.4,0,0
+reactive,crowded,132,success,7.8,0,0
+reactive,crowded,133,success,9.1,0,0
+reactive,crowded,134,success,11.6,0,0
+reactive,crowded,135,success,12.5,0,0
+reactive,crowded,136,success,13.5,0,0
+reactive,crowded,137,success,18.9,0,0
+reactive,crowded,138,success,10.2,0,0
+reactive,crowded,139,success,13.6,0,0
+reactive,crowded,140,success,20.0,0,0
+reactive,crowded,141,success,10.9,0,0
+reactive,crowded,142,failed,60.0,0,0
+reactive,crowded,143,success,10.0,0,0
+reactive,crowded,144,success,55.5,0,0
+reactive,crowded,145,success,7.5,0,0
+reactive,crowded,146,failed,60.0,14,0
+reactive,crowded,147,success,14.4,0,0
+reactive,crowded,148,success,21.6,0,0
+reactive,crowded,149,success,19.5,0,0
+reactive,crowded,150,success,11.3,0,0
+reactive,crowded,151,success,11.3,0,0
+reactive,crowded,152,success,34.4,0,0
+reactive,crowded,153,success,10.4,0,0
+reactive,crowded,154,success,6.8,0,0
+reactive,crowded,155,success,16.9,0,0
+reactive,crowded,156,success,11.3,0,0
+reactive,crowded,157,success,21.6,0,0
+reactive,crowded,158,success,13.8,0,0
+reactive,crowded,159,success,12.2,0,0
+reactive,crowded,160,success,7.9,0,0
+reactive,crowded,161,success,12.9,0,0
+reactive,crowded,162,success,15.4,0,0
+reactive,crowded,163,success,13.9,0,0
+reactive,crowded,164,success,10.5,0,0
+reactive,crowded,165,success,8.8,0,0
+reactive,crowded,166,success,16.5,0,0
+reactive,crowded,167,success,9.5,0,0
+reactive,crowded,168,success,14.1,0,0
+reactive,crowded,169,success,15.8,0,0
+reactive,crowded,170,success,10.7,0,0
+reactive,crowded,171,success,11.3,0,0
+reactive,crowded,172,success,27.4,4,0
+reactive,crowded,173,success,9.0,0,0
+reactive,crowded,174,success,15.9,0,0
+reactive,crowded,175,success,8.4,0,0
+reactive,crowded,176,success,14.3,0,0
+reactive,crowded,177,success,13.4,0,0
+reactive,crowded,178,success,46.2,2,0
+reactive,crowded,179,success,8.9,0,0
+reactive,crowded,180,success,10.9,0,0
+reactive,crowded,181,success,23.5,0,0
+reactive,crowded,182,success,17.3,0,0
+reactive,crowded,183,failed,60.0,0,0
+reactive,crowded,184,success,14.8,0,0
+reactive,crowded,185,success,12.1,0,0
+reactive,crowded,186,success,21.5,0,0
+reactive,crowded,187,success,17.6,0,0
+reactive,crowded,188,success,8.4,0,0
+reactive,crowded,189,success,33.6,0,0
+reactive,crowded,190,success,10.4,0,0
+reactive,crowded,191,success,8.2,0,0
+reactive,crowded,192,success,8.3,0,0
+reactive,crowded,193,success,7.3,0,0
+reactive,crowded,194,success,28.3,21,0
+reactive,crowded,195,success,17.7,0,0
+reactive,crowded,196,success,9.6,0,0
+reactive,crowded,197,success,12.4,0,0
+reactive,crowded,198,success,7.7,0,0
+reactive,crowded,199,success,15.0,0,0
+champion,doorway,0,success,14.4,0,0
+champion,doorway,1,failed,56.9,0,0
+champion,doorway,2,success,24.3,0,0
+champion,doorway,3,success,39.3,0,0
+champion,doorway,4,success,13.4,0,0
+champion,doorway,5,success,16.3,0,0
+champion,doorway,6,success,17.7,0,0
+champion,doorway,7,success,14.6,0,0
+champion,doorway,8,success,42.1,10,0
+champion,doorway,9,success,12.3,0,0
+champion,doorway,10,success,46.7,20,0
+champion,doorway,11,failed,60.0,0,0
+champion,doorway,12,success,17.4,0,0
+champion,doorway,13,failed,60.0,0,0
+champion,doorway,14,success,13.0,0,0
+champion,doorway,15,success,21.0,0,0
+champion,doorway,16,success,17.6,0,0
+champion,doorway,17,success,15.4,0,0
+champion,doorway,18,success,14.3,0,0
+champion,doorway,19,success,17.6,0,0
+champion,doorway,20,success,14.7,10,0
+champion,doorway,21,success,17.2,0,0
+champion,doorway,22,success,22.5,9,0
+champion,doorway,23,failed,60.0,0,0
+champion,doorway,24,success,14.5,0,0
+champion,doorway,25,success,15.4,0,0
+champion,doorway,26,success,15.2,5,0
+champion,doorway,27,success,14.1,0,0
+champion,doorway,28,success,16.5,0,0
+champion,doorway,29,success,16.5,0,0
+champion,doorway,30,success,15.6,8,0
+champion,doorway,31,success,13.5,0,0
+champion,doorway,32,failed,60.0,0,0
+champion,doorway,33,success,19.0,0,0
+champion,doorway,34,success,15.1,0,0
+champion,doorway,35,success,15.3,8,0
+champion,doorway,36,success,16.2,7,0
+champion,doorway,37,success,18.3,0,0
+champion,doorway,38,success,17.4,0,0
+champion,doorway,39,success,17.7,0,0
+champion,doorway,40,success,17.2,8,0
+champion,doorway,41,success,16.8,0,0
+champion,doorway,42,failed,60.0,0,0
+champion,doorway,43,success,15.7,0,0
+champion,doorway,44,success,18.8,0,0
+champion,doorway,45,success,14.5,9,0
+champion,doorway,46,success,12.4,0,0
+champion,doorway,47,success,16.9,0,0
+champion,doorway,48,failed,60.0,0,0
+champion,doorway,49,failed,60.0,0,0
+champion,doorway,50,success,12.8,0,0
+champion,doorway,51,success,13.8,0,0
+champion,doorway,52,success,48.2,41,0
+champion,doorway,53,success,12.7,0,0
+champion,doorway,54,failed,60.0,0,0
+champion,doorway,55,success,21.5,6,0
+champion,doorway,56,success,12.4,0,0
+champion,doorway,57,success,16.4,0,0
+champion,doorway,58,success,15.3,0,0
+champion,doorway,59,success,21.0,16,0
+champion,doorway,60,failed,60.0,4,0
+champion,doorway,61,success,21.3,10,0
+champion,doorway,62,success,14.4,0,0
+champion,doorway,63,success,21.8,0,0
+champion,doorway,64,success,15.2,14,0
+champion,doorway,65,success,14.4,0,0
+champion,doorway,66,failed,60.0,0,0
+champion,doorway,67,failed,60.0,0,0
+champion,doorway,68,success,20.3,0,0
+champion,doorway,69,success,16.8,0,0
+champion,doorway,70,success,19.6,0,0
+champion,doorway,71,failed,53.2,0,0
+champion,doorway,72,failed,60.0,0,0
+champion,doorway,73,success,13.8,0,0
+champion,doorway,74,success,15.0,0,0
+champion,doorway,75,success,22.6,0,0
+champion,doorway,76,success,20.0,19,0
+champion,doorway,77,success,19.3,10,0
+champion,doorway,78,success,18.5,0,0
+champion,doorway,79,success,19.2,0,0
+champion,doorway,80,failed,60.0,0,0
+champion,doorway,81,success,17.0,0,0
+champion,doorway,82,success,24.2,9,0
+champion,doorway,83,success,16.8,0,0
+champion,doorway,84,success,17.4,0,0
+champion,doorway,85,success,31.6,26,0
+champion,doorway,86,success,20.7,6,0
+champion,doorway,87,failed,60.0,0,0
+champion,doorway,88,success,23.8,25,0
+champion,doorway,89,success,15.0,0,0
+champion,doorway,90,success,15.1,0,0
+champion,doorway,91,failed,60.0,0,0
+champion,doorway,92,failed,60.0,0,0
+champion,doorway,93,success,16.5,0,0
+champion,doorway,94,success,22.9,0,0
+champion,doorway,95,success,18.1,0,0
+champion,doorway,96,success,17.0,0,0
+champion,doorway,97,success,16.4,0,0
+champion,doorway,98,success,20.3,0,0
+champion,doorway,99,success,15.7,0,0
+champion,doorway,100,failed,60.0,0,0
+champion,doorway,101,success,13.6,0,0
+champion,doorway,102,success,22.8,8,0
+champion,doorway,103,success,18.8,18,0
+champion,doorway,104,success,26.9,20,0
+champion,doorway,105,failed,60.0,0,0
+champion,doorway,106,failed,60.0,0,0
+champion,doorway,107,success,19.8,10,0
+champion,doorway,108,success,12.4,0,0
+champion,doorway,109,success,18.1,0,0
+champion,doorway,110,success,18.8,0,0
+champion,doorway,111,success,17.7,0,0
+champion,doorway,112,success,17.6,0,0
+champion,doorway,113,success,17.5,0,0
+champion,doorway,114,success,20.2,23,0
+champion,doorway,115,failed,60.0,0,0
+champion,doorway,116,success,21.1,0,0
+champion,doorway,117,success,19.3,8,0
+champion,doorway,118,success,14.5,0,0
+champion,doorway,119,success,15.7,0,0
+champion,doorway,120,success,16.4,0,0
+champion,doorway,121,success,22.4,0,0
+champion,doorway,122,success,20.8,11,0
+champion,doorway,123,failed,60.0,0,0
+champion,doorway,124,success,17.4,0,0
+champion,doorway,125,success,14.2,9,0
+champion,doorway,126,success,16.4,0,0
+champion,doorway,127,success,17.5,9,0
+champion,doorway,128,success,17.8,0,0
+champion,doorway,129,success,15.9,0,0
+champion,doorway,130,success,17.2,0,0
+champion,doorway,131,success,19.1,0,0
+champion,doorway,132,failed,60.0,0,0
+champion,doorway,133,success,15.2,0,0
+champion,doorway,134,success,20.8,10,0
+champion,doorway,135,success,13.8,0,0
+champion,doorway,136,success,16.8,0,0
+champion,doorway,137,success,18.3,0,0
+champion,doorway,138,success,10.2,0,0
+champion,doorway,139,success,19.5,0,0
+champion,doorway,140,success,32.5,8,0
+champion,doorway,141,success,59.2,10,0
+champion,doorway,142,success,13.9,0,0
+champion,doorway,143,success,14.1,0,0
+champion,doorway,144,success,39.8,1,0
+champion,doorway,145,success,20.9,0,0
+champion,doorway,146,success,22.9,20,0
+champion,doorway,147,success,13.6,0,0
+champion,doorway,148,success,16.1,0,0
+champion,doorway,149,success,21.0,0,0
+champion,doorway,150,success,15.8,0,0
+champion,doorway,151,success,29.7,16,0
+champion,doorway,152,failed,60.0,0,0
+champion,doorway,153,failed,60.0,0,0
+champion,doorway,154,success,23.7,26,0
+champion,doorway,155,success,17.0,0,0
+champion,doorway,156,success,15.8,8,0
+champion,doorway,157,success,15.3,0,0
+champion,doorway,158,success,17.6,0,0
+champion,doorway,159,success,15.5,0,0
+champion,doorway,160,failed,60.0,0,0
+champion,doorway,161,success,24.8,9,0
+champion,doorway,162,success,15.7,0,0
+champion,doorway,163,failed,60.0,0,0
+champion,doorway,164,success,16.9,0,0
+champion,doorway,165,success,19.2,0,0
+champion,doorway,166,success,18.5,0,0
+champion,doorway,167,success,11.5,0,0
+champion,doorway,168,success,20.3,23,0
+champion,doorway,169,success,15.9,8,0
+champion,doorway,170,success,25.6,17,0
+champion,doorway,171,success,16.8,0,0
+champion,doorway,172,success,16.9,0,0
+champion,doorway,173,success,11.9,0,0
+champion,doorway,174,success,13.9,0,0
+champion,doorway,175,success,13.5,0,0
+champion,doorway,176,success,41.3,24,0
+champion,doorway,177,success,19.8,0,0
+champion,doorway,178,success,21.3,7,0
+champion,doorway,179,success,23.4,10,0
+champion,doorway,180,success,14.6,0,0
+champion,doorway,181,success,18.0,0,0
+champion,doorway,182,success,42.8,0,0
+champion,doorway,183,success,28.6,12,0
+champion,doorway,184,success,20.6,1,0
+champion,doorway,185,success,17.5,0,0
+champion,doorway,186,success,21.9,0,0
+champion,doorway,187,success,13.5,0,0
+champion,doorway,188,failed,60.0,0,0
+champion,doorway,189,success,18.3,0,0
+champion,doorway,190,failed,60.0,0,0
+champion,doorway,191,failed,60.0,0,0
+champion,doorway,192,success,51.1,28,0
+champion,doorway,193,success,15.7,0,0
+champion,doorway,194,success,16.3,10,0
+champion,doorway,195,success,16.5,0,0
+champion,doorway,196,failed,60.0,0,0
+champion,doorway,197,success,17.7,0,0
+champion,doorway,198,success,19.0,0,0
+champion,doorway,199,failed,60.0,0,0
+"champion, no supervisor",doorway,0,success,14.4,0,0
+"champion, no supervisor",doorway,1,failed,56.9,0,0
+"champion, no supervisor",doorway,2,success,24.3,0,0
+"champion, no supervisor",doorway,3,success,39.3,0,0
+"champion, no supervisor",doorway,4,success,13.4,0,0
+"champion, no supervisor",doorway,5,success,16.3,0,0
+"champion, no supervisor",doorway,6,success,17.7,0,0
+"champion, no supervisor",doorway,7,success,14.6,0,0
+"champion, no supervisor",doorway,8,success,41.1,0,0
+"champion, no supervisor",doorway,9,success,12.3,0,0
+"champion, no supervisor",doorway,10,success,44.1,0,0
+"champion, no supervisor",doorway,11,failed,60.0,0,0
+"champion, no supervisor",doorway,12,success,17.4,0,0
+"champion, no supervisor",doorway,13,failed,60.0,0,0
+"champion, no supervisor",doorway,14,success,13.0,0,0
+"champion, no supervisor",doorway,15,success,21.0,0,0
+"champion, no supervisor",doorway,16,success,17.6,0,0
+"champion, no supervisor",doorway,17,success,15.4,0,0
+"champion, no supervisor",doorway,18,success,14.3,0,0
+"champion, no supervisor",doorway,19,success,17.6,0,0
+"champion, no supervisor",doorway,20,success,13.5,0,0
+"champion, no supervisor",doorway,21,success,17.2,0,0
+"champion, no supervisor",doorway,22,crash,46.3,0,0
+"champion, no supervisor",doorway,23,failed,60.0,0,0
+"champion, no supervisor",doorway,24,success,14.5,0,0
+"champion, no supervisor",doorway,25,success,15.4,0,0
+"champion, no supervisor",doorway,26,success,14.6,0,0
+"champion, no supervisor",doorway,27,success,14.1,0,0
+"champion, no supervisor",doorway,28,success,16.5,0,0
+"champion, no supervisor",doorway,29,success,16.5,0,0
+"champion, no supervisor",doorway,30,success,14.8,0,0
+"champion, no supervisor",doorway,31,success,13.5,0,0
+"champion, no supervisor",doorway,32,failed,60.0,0,0
+"champion, no supervisor",doorway,33,success,19.0,0,0
+"champion, no supervisor",doorway,34,success,15.1,0,0
+"champion, no supervisor",doorway,35,success,14.3,0,0
+"champion, no supervisor",doorway,36,success,15.3,0,0
+"champion, no supervisor",doorway,37,success,18.3,0,0
+"champion, no supervisor",doorway,38,success,17.4,0,0
+"champion, no supervisor",doorway,39,success,17.7,0,0
+"champion, no supervisor",doorway,40,success,16.4,0,0
+"champion, no supervisor",doorway,41,success,16.8,0,0
+"champion, no supervisor",doorway,42,failed,60.0,0,0
+"champion, no supervisor",doorway,43,success,15.7,0,0
+"champion, no supervisor",doorway,44,success,18.8,0,0
+"champion, no supervisor",doorway,45,success,13.5,0,0
+"champion, no supervisor",doorway,46,success,12.4,0,0
+"champion, no supervisor",doorway,47,success,16.9,0,0
+"champion, no supervisor",doorway,48,failed,60.0,0,0
+"champion, no supervisor",doorway,49,failed,60.0,0,0
+"champion, no supervisor",doorway,50,success,12.8,0,0
+"champion, no supervisor",doorway,51,success,13.8,0,0
+"champion, no supervisor",doorway,52,crash,57.7,0,0
+"champion, no supervisor",doorway,53,success,12.7,0,0
+"champion, no supervisor",doorway,54,failed,60.0,0,0
+"champion, no supervisor",doorway,55,success,20.8,0,0
+"champion, no supervisor",doorway,56,success,12.4,0,0
+"champion, no supervisor",doorway,57,success,16.4,0,0
+"champion, no supervisor",doorway,58,success,15.3,0,0
+"champion, no supervisor",doorway,59,success,19.2,0,0
+"champion, no supervisor",doorway,60,failed,60.0,0,0
+"champion, no supervisor",doorway,61,success,20.1,0,0
+"champion, no supervisor",doorway,62,success,14.4,0,0
+"champion, no supervisor",doorway,63,success,21.8,0,0
+"champion, no supervisor",doorway,64,success,13.6,0,0
+"champion, no supervisor",doorway,65,success,14.4,0,0
+"champion, no supervisor",doorway,66,failed,60.0,0,0
+"champion, no supervisor",doorway,67,failed,60.0,0,0
+"champion, no supervisor",doorway,68,success,20.3,0,0
+"champion, no supervisor",doorway,69,success,16.8,0,0
+"champion, no supervisor",doorway,70,success,19.6,0,0
+"champion, no supervisor",doorway,71,failed,53.2,0,0
+"champion, no supervisor",doorway,72,failed,60.0,0,0
+"champion, no supervisor",doorway,73,success,13.8,0,0
+"champion, no supervisor",doorway,74,success,15.0,0,0
+"champion, no supervisor",doorway,75,success,22.6,0,0
+"champion, no supervisor",doorway,76,success,17.9,0,0
+"champion, no supervisor",doorway,77,success,18.1,0,0
+"champion, no supervisor",doorway,78,success,18.5,0,0
+"champion, no supervisor",doorway,79,success,19.2,0,0
+"champion, no supervisor",doorway,80,failed,60.0,0,0
+"champion, no supervisor",doorway,81,success,17.0,0,0
+"champion, no supervisor",doorway,82,success,23.3,0,0
+"champion, no supervisor",doorway,83,success,16.8,0,0
+"champion, no supervisor",doorway,84,success,17.4,0,0
+"champion, no supervisor",doorway,85,success,28.5,0,0
+"champion, no supervisor",doorway,86,success,20.1,0,0
+"champion, no supervisor",doorway,87,failed,60.0,0,0
+"champion, no supervisor",doorway,88,crash,47.9,0,0
+"champion, no supervisor",doorway,89,success,15.0,0,0
+"champion, no supervisor",doorway,90,success,15.1,0,0
+"champion, no supervisor",doorway,91,failed,60.0,0,0
+"champion, no supervisor",doorway,92,failed,60.0,0,0
+"champion, no supervisor",doorway,93,success,16.5,0,0
+"champion, no supervisor",doorway,94,success,22.9,0,0
+"champion, no supervisor",doorway,95,success,18.1,0,0
+"champion, no supervisor",doorway,96,success,17.0,0,0
+"champion, no supervisor",doorway,97,success,16.4,0,0
+"champion, no supervisor",doorway,98,success,20.3,0,0
+"champion, no supervisor",doorway,99,success,15.7,0,0
+"champion, no supervisor",doorway,100,failed,60.0,0,0
+"champion, no supervisor",doorway,101,success,13.6,0,0
+"champion, no supervisor",doorway,102,success,21.8,0,0
+"champion, no supervisor",doorway,103,success,16.5,0,0
+"champion, no supervisor",doorway,104,crash,51.3,0,0
+"champion, no supervisor",doorway,105,failed,60.0,0,0
+"champion, no supervisor",doorway,106,failed,60.0,0,0
+"champion, no supervisor",doorway,107,success,18.4,0,0
+"champion, no supervisor",doorway,108,success,12.4,0,0
+"champion, no supervisor",doorway,109,success,18.1,0,0
+"champion, no supervisor",doorway,110,success,18.8,0,0
+"champion, no supervisor",doorway,111,success,17.7,0,0
+"champion, no supervisor",doorway,112,success,17.6,0,0
+"champion, no supervisor",doorway,113,success,17.5,0,0
+"champion, no supervisor",doorway,114,crash,45.1,0,0
+"champion, no supervisor",doorway,115,failed,60.0,0,0
+"champion, no supervisor",doorway,116,success,21.1,0,0
+"champion, no supervisor",doorway,117,success,18.3,0,0
+"champion, no supervisor",doorway,118,success,14.5,0,0
+"champion, no supervisor",doorway,119,success,15.7,0,0
+"champion, no supervisor",doorway,120,success,16.4,0,0
+"champion, no supervisor",doorway,121,success,22.4,0,0
+"champion, no supervisor",doorway,122,success,19.4,0,0
+"champion, no supervisor",doorway,123,failed,60.0,0,0
+"champion, no supervisor",doorway,124,success,17.4,0,0
+"champion, no supervisor",doorway,125,success,13.6,0,0
+"champion, no supervisor",doorway,126,success,16.4,0,0
+"champion, no supervisor",doorway,127,success,16.5,0,0
+"champion, no supervisor",doorway,128,success,17.8,0,0
+"champion, no supervisor",doorway,129,success,15.9,0,0
+"champion, no supervisor",doorway,130,success,17.2,0,0
+"champion, no supervisor",doorway,131,success,19.1,0,0
+"champion, no supervisor",doorway,132,failed,60.0,0,0
+"champion, no supervisor",doorway,133,success,15.2,0,0
+"champion, no supervisor",doorway,134,success,19.7,0,0
+"champion, no supervisor",doorway,135,success,13.8,0,0
+"champion, no supervisor",doorway,136,success,16.8,0,0
+"champion, no supervisor",doorway,137,success,18.3,0,0
+"champion, no supervisor",doorway,138,success,10.2,0,0
+"champion, no supervisor",doorway,139,success,19.5,0,0
+"champion, no supervisor",doorway,140,success,31.6,0,0
+"champion, no supervisor",doorway,141,success,58.0,0,0
+"champion, no supervisor",doorway,142,success,13.9,0,0
+"champion, no supervisor",doorway,143,success,14.1,0,0
+"champion, no supervisor",doorway,144,success,39.8,0,0
+"champion, no supervisor",doorway,145,success,20.9,0,0
+"champion, no supervisor",doorway,146,crash,48.7,0,0
+"champion, no supervisor",doorway,147,success,13.6,0,0
+"champion, no supervisor",doorway,148,success,16.1,0,0
+"champion, no supervisor",doorway,149,success,21.0,0,0
+"champion, no supervisor",doorway,150,success,15.8,0,0
+"champion, no supervisor",doorway,151,success,27.8,0,0
+"champion, no supervisor",doorway,152,failed,60.0,0,0
+"champion, no supervisor",doorway,153,failed,60.0,0,0
+"champion, no supervisor",doorway,154,success,20.6,0,0
+"champion, no supervisor",doorway,155,success,17.0,0,0
+"champion, no supervisor",doorway,156,success,15.0,0,0
+"champion, no supervisor",doorway,157,success,15.3,0,0
+"champion, no supervisor",doorway,158,success,17.6,0,0
+"champion, no supervisor",doorway,159,success,15.5,0,0
+"champion, no supervisor",doorway,160,failed,60.0,0,0
+"champion, no supervisor",doorway,161,success,23.6,0,0
+"champion, no supervisor",doorway,162,success,15.7,0,0
+"champion, no supervisor",doorway,163,failed,60.0,0,0
+"champion, no supervisor",doorway,164,success,16.9,0,0
+"champion, no supervisor",doorway,165,success,19.2,0,0
+"champion, no supervisor",doorway,166,success,18.5,0,0
+"champion, no supervisor",doorway,167,success,11.5,0,0
+"champion, no supervisor",doorway,168,success,17.8,0,0
+"champion, no supervisor",doorway,169,success,15.0,0,0
+"champion, no supervisor",doorway,170,success,23.4,0,0
+"champion, no supervisor",doorway,171,success,16.8,0,0
+"champion, no supervisor",doorway,172,success,16.9,0,0
+"champion, no supervisor",doorway,173,success,11.9,0,0
+"champion, no supervisor",doorway,174,success,13.9,0,0
+"champion, no supervisor",doorway,175,success,13.5,0,0
+"champion, no supervisor",doorway,176,success,38.6,0,0
+"champion, no supervisor",doorway,177,success,19.8,0,0
+"champion, no supervisor",doorway,178,success,20.5,0,0
+"champion, no supervisor",doorway,179,success,22.1,0,0
+"champion, no supervisor",doorway,180,success,14.6,0,0
+"champion, no supervisor",doorway,181,success,18.0,0,0
+"champion, no supervisor",doorway,182,success,42.8,0,0
+"champion, no supervisor",doorway,183,success,27.6,0,0
+"champion, no supervisor",doorway,184,success,20.5,0,0
+"champion, no supervisor",doorway,185,success,17.5,0,0
+"champion, no supervisor",doorway,186,success,21.9,0,0
+"champion, no supervisor",doorway,187,success,13.5,0,0
+"champion, no supervisor",doorway,188,failed,60.0,0,0
+"champion, no supervisor",doorway,189,success,18.3,0,0
+"champion, no supervisor",doorway,190,failed,60.0,0,0
+"champion, no supervisor",doorway,191,failed,60.0,0,0
+"champion, no supervisor",doorway,192,crash,60.0,0,0
+"champion, no supervisor",doorway,193,success,15.7,0,0
+"champion, no supervisor",doorway,194,success,15.0,0,0
+"champion, no supervisor",doorway,195,success,16.5,0,0
+"champion, no supervisor",doorway,196,failed,60.0,0,0
+"champion, no supervisor",doorway,197,success,17.7,0,0
+"champion, no supervisor",doorway,198,success,19.0,0,0
+"champion, no supervisor",doorway,199,failed,60.0,0,0
+reactive,doorway,0,success,15.1,0,0
+reactive,doorway,1,failed,60.0,0,0
+reactive,doorway,2,success,24.7,0,0
+reactive,doorway,3,failed,60.0,0,0
+reactive,doorway,4,success,12.9,0,0
+reactive,doorway,5,success,16.9,0,0
+reactive,doorway,6,success,17.5,0,0
+reactive,doorway,7,success,38.3,0,0
+reactive,doorway,8,failed,60.0,0,0
+reactive,doorway,9,failed,60.0,0,0
+reactive,doorway,10,failed,60.0,0,0
+reactive,doorway,11,failed,60.0,0,0
+reactive,doorway,12,success,17.3,0,0
+reactive,doorway,13,failed,60.0,0,0
+reactive,doorway,14,success,13.1,0,0
+reactive,doorway,15,success,22.0,0,0
+reactive,doorway,16,success,17.9,0,0
+reactive,doorway,17,success,15.6,0,0
+reactive,doorway,18,success,14.3,0,0
+reactive,doorway,19,success,18.9,0,0
+reactive,doorway,20,success,15.9,0,0
+reactive,doorway,21,success,17.2,0,0
+reactive,doorway,22,failed,60.0,0,0
+reactive,doorway,23,failed,60.0,13,0
+reactive,doorway,24,success,14.6,0,0
+reactive,doorway,25,success,15.6,0,0
+reactive,doorway,26,success,15.3,0,0
+reactive,doorway,27,success,13.9,0,0
+reactive,doorway,28,success,16.6,0,0
+reactive,doorway,29,success,16.5,0,0
+reactive,doorway,30,success,14.9,0,0
+reactive,doorway,31,success,13.7,0,0
+reactive,doorway,32,failed,60.0,0,0
+reactive,doorway,33,success,18.9,0,0
+reactive,doorway,34,success,15.3,0,0
+reactive,doorway,35,success,21.7,0,0
+reactive,doorway,36,success,15.8,0,0
+reactive,doorway,37,success,18.5,0,0
+reactive,doorway,38,success,17.3,0,0
+reactive,doorway,39,success,20.4,0,0
+reactive,doorway,40,success,17.2,0,0
+reactive,doorway,41,success,16.9,0,0
+reactive,doorway,42,failed,60.0,0,0
+reactive,doorway,43,success,16.7,0,0
+reactive,doorway,44,success,19.6,0,0
+reactive,doorway,45,success,15.6,0,0
+reactive,doorway,46,success,13.3,0,0
+reactive,doorway,47,success,16.9,0,0
+reactive,doorway,48,failed,60.0,0,0
+reactive,doorway,49,failed,60.0,0,0
+reactive,doorway,50,success,12.4,0,0
+reactive,doorway,51,success,13.7,0,0
+reactive,doorway,52,failed,60.0,0,0
+reactive,doorway,53,success,13.4,0,0
+reactive,doorway,54,failed,60.0,0,0
+reactive,doorway,55,failed,60.0,0,0
+reactive,doorway,56,success,12.4,0,0
+reactive,doorway,57,success,17.4,0,0
+reactive,doorway,58,success,15.3,0,0
+reactive,doorway,59,failed,60.0,0,0
+reactive,doorway,60,failed,60.0,0,0
+reactive,doorway,61,success,20.9,0,0
+reactive,doorway,62,success,14.3,0,0
+reactive,doorway,63,success,21.8,0,0
+reactive,doorway,64,failed,60.0,0,0
+reactive,doorway,65,success,14.3,0,0
+reactive,doorway,66,failed,60.0,0,0
+reactive,doorway,67,failed,60.0,0,0
+reactive,doorway,68,success,20.1,0,0
+reactive,doorway,69,success,17.1,0,0
+reactive,doorway,70,success,19.7,0,0
+reactive,doorway,71,failed,60.0,0,0
+reactive,doorway,72,failed,60.0,14,0
+reactive,doorway,73,success,14.3,0,0
+reactive,doorway,74,success,15.6,0,0
+reactive,doorway,75,failed,60.0,0,0
+reactive,doorway,76,failed,60.0,0,0
+reactive,doorway,77,failed,60.0,0,0
+reactive,doorway,78,success,18.3,0,0
+reactive,doorway,79,success,19.1,0,0
+reactive,doorway,80,failed,60.0,0,0
+reactive,doorway,81,success,17.0,0,0
+reactive,doorway,82,success,38.5,0,0
+reactive,doorway,83,success,16.2,0,0
+reactive,doorway,84,success,17.6,0,0
+reactive,doorway,85,failed,60.0,0,0
+reactive,doorway,86,success,21.1,0,0
+reactive,doorway,87,failed,60.0,7,0
+reactive,doorway,88,failed,60.0,0,0
+reactive,doorway,89,success,15.0,0,0
+reactive,doorway,90,success,14.6,0,0
+reactive,doorway,91,failed,60.0,0,0
+reactive,doorway,92,failed,60.0,0,0
+reactive,doorway,93,success,17.0,0,0
+reactive,doorway,94,failed,60.0,0,0
+reactive,doorway,95,success,18.1,0,0
+reactive,doorway,96,success,17.2,0,0
+reactive,doorway,97,success,16.4,0,0
+reactive,doorway,98,success,19.4,0,0
+reactive,doorway,99,success,15.8,0,0
+reactive,doorway,100,failed,60.0,0,0
+reactive,doorway,101,success,13.9,0,0
+reactive,doorway,102,success,23.2,0,0
+reactive,doorway,103,failed,60.0,0,0
+reactive,doorway,104,failed,60.0,0,0
+reactive,doorway,105,failed,60.0,0,0
+reactive,doorway,106,failed,60.0,0,0
+reactive,doorway,107,success,20.1,0,0
+reactive,doorway,108,success,12.8,0,0
+reactive,doorway,109,failed,60.0,0,0
+reactive,doorway,110,failed,60.0,5,0
+reactive,doorway,111,success,17.6,0,0
+reactive,doorway,112,success,18.0,0,0
+reactive,doorway,113,success,32.5,0,0
+reactive,doorway,114,failed,60.0,1,0
+reactive,doorway,115,failed,60.0,17,0
+reactive,doorway,116,success,22.0,0,0
+reactive,doorway,117,success,18.6,0,0
+reactive,doorway,118,success,14.3,0,0
+reactive,doorway,119,success,15.6,0,0
+reactive,doorway,120,success,16.4,0,0
+reactive,doorway,121,success,21.9,0,0
+reactive,doorway,122,success,20.5,0,0
+reactive,doorway,123,failed,60.0,0,0
+reactive,doorway,124,success,17.4,0,0
+reactive,doorway,125,success,14.4,0,0
+reactive,doorway,126,success,16.2,0,0
+reactive,doorway,127,success,35.8,0,0
+reactive,doorway,128,success,19.4,0,0
+reactive,doorway,129,success,15.3,0,0
+reactive,doorway,130,success,17.4,0,0
+reactive,doorway,131,failed,60.0,14,0
+reactive,doorway,132,failed,60.0,0,0
+reactive,doorway,133,failed,60.0,0,0
+reactive,doorway,134,success,20.5,0,0
+reactive,doorway,135,success,13.9,0,0
+reactive,doorway,136,success,16.9,0,0
+reactive,doorway,137,failed,60.0,0,0
+reactive,doorway,138,success,10.1,0,0
+reactive,doorway,139,failed,60.0,0,0
+reactive,doorway,140,failed,60.0,0,0
+reactive,doorway,141,failed,60.0,0,0
+reactive,doorway,142,success,17.6,0,0
+reactive,doorway,143,success,14.6,0,0
+reactive,doorway,144,failed,60.0,0,0
+reactive,doorway,145,success,21.0,0,0
+reactive,doorway,146,failed,60.0,0,0
+reactive,doorway,147,success,14.4,0,0
+reactive,doorway,148,success,16.9,0,0
+reactive,doorway,149,success,20.6,0,0
+reactive,doorway,150,success,16.2,0,0
+reactive,doorway,151,failed,60.0,0,0
+reactive,doorway,152,failed,60.0,0,0
+reactive,doorway,153,failed,60.0,0,0
+reactive,doorway,154,failed,60.0,0,0
+reactive,doorway,155,success,17.3,0,0
+reactive,doorway,156,success,38.7,0,0
+reactive,doorway,157,success,15.3,0,0
+reactive,doorway,158,success,17.5,0,0
+reactive,doorway,159,success,15.7,0,0
+reactive,doorway,160,failed,60.0,11,0
+reactive,doorway,161,failed,60.0,0,0
+reactive,doorway,162,success,15.5,0,0
+reactive,doorway,163,failed,60.0,0,0
+reactive,doorway,164,success,17.0,0,0
+reactive,doorway,165,success,19.3,0,0
+reactive,doorway,166,success,18.8,0,0
+reactive,doorway,167,success,11.6,0,0
+reactive,doorway,168,failed,60.0,0,0
+reactive,doorway,169,success,16.0,0,0
+reactive,doorway,170,success,39.2,0,0
+reactive,doorway,171,success,17.5,0,0
+reactive,doorway,172,failed,60.0,0,0
+reactive,doorway,173,success,11.9,0,0
+reactive,doorway,174,success,14.2,0,0
+reactive,doorway,175,success,13.5,0,0
+reactive,doorway,176,failed,60.0,0,0
+reactive,doorway,177,success,19.9,0,0
+reactive,doorway,178,success,21.6,0,0
+reactive,doorway,179,failed,60.0,0,0
+reactive,doorway,180,success,14.4,0,0
+reactive,doorway,181,success,39.4,0,0
+reactive,doorway,182,failed,60.0,0,0
+reactive,doorway,183,failed,60.0,0,0
+reactive,doorway,184,success,21.5,0,0
+reactive,doorway,185,failed,60.0,0,0
+reactive,doorway,186,success,21.7,0,0
+reactive,doorway,187,success,13.6,0,0
+reactive,doorway,188,failed,60.0,0,0
+reactive,doorway,189,success,19.0,0,0
+reactive,doorway,190,failed,60.0,0,0
+reactive,doorway,191,failed,60.0,0,0
+reactive,doorway,192,failed,60.0,0,0
+reactive,doorway,193,success,15.2,0,0
+reactive,doorway,194,success,16.2,0,0
+reactive,doorway,195,success,16.8,0,0
+reactive,doorway,196,success,32.1,0,0
+reactive,doorway,197,success,18.6,0,0
+reactive,doorway,198,success,18.4,0,0
+reactive,doorway,199,failed,60.0,0,0
