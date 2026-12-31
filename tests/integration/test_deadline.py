@@ -9,6 +9,7 @@ from robonav.runtime.sim_robot import SimRobot
 from robonav.safety.supervisor import SafetySupervisor
 from robonav.sim.scenario import Scenario
 from robonav.sim.world import World
+from robonav.runtime.mission import State
 
 EMPTY_ROOM = Scenario(World(), Pose(1, 2.5, 0), 4, 2.5)
 
@@ -68,3 +69,12 @@ def test_emergency_stop_during_a_drive():
     assert not result.reached_goal
     assert result.interventions["emergency stop"] >= 35
     assert robot.v == 0.0
+
+def test_robot_drives_on_after_a_hang():
+    robot = SimRobot(EMPTY_ROOM)
+    loop = ControlLoop(robot, SometimesSlow([10], seconds=0.4), SafetySupervisor())
+    result = loop.drive_to(4, 2.5)
+    assert result.reached_goal
+    assert [event.state for event in result.events] == [
+        State.NAVIGATING, State.SAFETY_STOP, State.NAVIGATING, State.GOAL_REACHED,
+    ]

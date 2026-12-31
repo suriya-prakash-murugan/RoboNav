@@ -52,14 +52,16 @@ outcomes, interventions, failed = Counter(), Counter(), []
 for i, room in enumerate(load_split("validation")):
     robot = WatchedRobot(room)
     result = ControlLoop(robot, policy, supervisor).drive_to(room.goal_x, room.goal_y)
-    outcome = "crash" if robot.crashed else "success" if result.reached_goal else "timeout"
+    outcome = "crash" if robot.crashed else "success" if result.reached_goal else "failed"
     outcomes[outcome] += 1
     interventions += result.interventions
     if outcome != "success":
         failed.append(i)
+        last = result.events[-1]
+        print(f"room {i}: {outcome} after {last.time:.1f} s, {last.reason}")
 
 print(f"{args.policy}, supervisor {'OFF' if args.no_supervisor else 'on'}, 100 rooms")
-for name in ("success", "crash", "timeout"):
+for name in ("success", "crash", "failed"):
     print(f"{name:8}{outcomes[name]:4}")
 print(f"supervisor changed a command: {dict(interventions)}")
 if len(failed) <= 20:
