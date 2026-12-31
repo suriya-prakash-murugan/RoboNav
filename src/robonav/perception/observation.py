@@ -47,4 +47,7 @@ def build_observation(
         [v / MAX_LINEAR, omega / MAX_ANGULAR],                  # 27-28
         prev_action,                                            # 29-30
     ])
+    if not np.isfinite(obs).all():
+        raise InvalidScan("observation contains NaN or infinity")
     return np.clip(obs, -1.0, 1.0).astype(np.float32)
+    

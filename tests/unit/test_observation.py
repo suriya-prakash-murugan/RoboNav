@@ -44,3 +44,7 @@ def test_nan_scan_is_rejected():
     scan[10] = np.nan
     with pytest.raises(InvalidScan):
         clean_scan(scan)
+
+def test_nan_position_is_rejected():
+    with pytest.raises(InvalidScan):
+        build_observation(EMPTY, RelativeGoal(forward=np.nan, left=0.0), 0, 0, NO_ACTION)

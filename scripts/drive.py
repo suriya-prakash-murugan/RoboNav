@@ -15,6 +15,7 @@ from robonav.registry.models import ModelRegistry
 from robonav.runtime.control_loop import ControlLoop
 from robonav.runtime.sim_robot import SimRobot
 from robonav.safety.supervisor import Decision, SafetySupervisor
+from robonav.runtime.recorder import Recorder
 
 
 class NoSupervisor(SafetySupervisor):
@@ -40,6 +41,7 @@ class WatchedRobot(SimRobot):
 parser = argparse.ArgumentParser()
 parser.add_argument("--policy", choices=["champion", "reactive", "random"], default="champion")
 parser.add_argument("--no-supervisor", action="store_true")
+parser.add_argument("--room", type=int, help="drive only this room and record it")
 args = parser.parse_args()
 
 if args.policy == "champion":
@@ -47,6 +49,17 @@ if args.policy == "champion":
 else:
     policy = {"reactive": ReactivePolicy, "random": RandomPolicy}[args.policy]()
 supervisor = NoSupervisor() if args.no_supervisor else SafetySupervisor()
+
+if args.room is not None:
+    room = load_split("validation")[args.room]
+    path = f"runs/drives/room_{args.room}.jsonl"
+    recorder = Recorder(path)
+    loop = ControlLoop(SimRobot(room), policy, supervisor, recorder)
+    result = loop.drive_to(room.goal_x, room.goal_y)
+    recorder.close()
+    for event in result.events:
+        print(f"{event.time:5.1f} s  {event.state.value:13} {event.reason}")
+    raise SystemExit(f"Saved {path}")
 
 outcomes, interventions, failed = Counter(), Counter(), []
 for i, room in enumerate(load_split("validation")):

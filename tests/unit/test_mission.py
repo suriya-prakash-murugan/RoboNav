@@ -33,7 +33,7 @@ def test_blocked_robot_retries_three_times_then_fails():
     assert run(mission, 0, 50) is State.FAILED
     assert states(mission).count(State.BLOCKED) == 4
     assert mission.events[-1].reason == "still blocked after 3 retries"
-    assert mission.events[-1].time < 30
+    assert mission.events[-1].time < 40
 
 
 def test_moving_robot_is_not_blocked():

@@ -9,7 +9,7 @@ from robonav.geometry import Pose
 
 STUCK_SECONDS = 5.0
 STUCK_DISTANCE = 0.05   # moved less than this in STUCK_SECONDS: blocked
-RETRY_SECONDS = 2.0     # how long to wait before trying again
+RECOVERY_SECONDS = 5.0  # how long to look for a way out
 MAX_RETRIES = 3
 HEALTHY_SECONDS = 1.0   # how long all must be well before driving on
 
@@ -77,7 +77,7 @@ class Mission:
         elif self.state is State.BLOCKED:
             if self.retries >= MAX_RETRIES:
                 self._change(State.FAILED, now, f"still blocked after {MAX_RETRIES} retries")
-            elif now - self.since >= RETRY_SECONDS - 1e-9:
+            elif now - self.since >= RECOVERY_SECONDS - 1e-9:
                 self.retries += 1
                 self._change(State.NAVIGATING, now, f"retry {self.retries}")
 
