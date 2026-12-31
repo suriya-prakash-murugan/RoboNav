@@ -81,10 +81,11 @@ class Mission:
                 self.retries += 1
                 self._change(State.NAVIGATING, now, f"retry {self.retries}")
 
-        elif self.state is State.SAFETY_STOP:
-            if now - self.last_problem >= HEALTHY_SECONDS - 1e-9:
-                self._change(State.NAVIGATING, now, "healthy again")
-
+        elif (
+            self.state is State.SAFETY_STOP
+            and now - self.last_problem >= HEALTHY_SECONDS - 1e-9
+        ):
+            self._change(State.NAVIGATING, now, "healthy again")
         return self.state
 
     def _change(self, state: State, now: float, reason: str) -> None:

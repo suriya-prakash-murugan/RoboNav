@@ -3,14 +3,14 @@ from pathlib import Path
 
 import torch
 from stable_baselines3 import PPO
+from stable_baselines3.common.callbacks import CheckpointCallback
 from stable_baselines3.common.env_util import make_vec_env
 from stable_baselines3.common.vec_env import VecNormalize
-from stable_baselines3.common.callbacks import CheckpointCallback
 
-from robonav.training.callbacks import CollisionRateCallback
-from robonav.training.tracking import MLflowCallback
 from robonav.envs.navigation_env import NavigationEnv
+from robonav.training.callbacks import CollisionRateCallback
 from robonav.training.config import TrainConfig
+from robonav.training.tracking import MLflowCallback
 
 
 def train(config: TrainConfig, output_dir: Path = Path("models")) -> Path:

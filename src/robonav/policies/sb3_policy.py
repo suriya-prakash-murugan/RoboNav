@@ -4,8 +4,8 @@ from pathlib import Path
 import numpy as np
 from stable_baselines3 import PPO
 
-from robonav.policies.base import Policy
 from robonav.perception.observation import OBS_SIZE
+from robonav.policies.base import Policy
 
 
 class SB3Policy(Policy):

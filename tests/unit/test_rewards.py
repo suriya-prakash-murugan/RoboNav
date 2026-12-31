@@ -6,11 +6,11 @@ from robonav.envs.rewards import RewardConfig, compute_reward
 
 def reward(**changes):
     """A quiet step (not moving, nothing nearby) plus any changes."""
-    step = dict(
-        prev_distance=2.0, distance=2.0, bearing=0.0, clearance=1.0,
-        action=np.zeros(2), prev_action=np.zeros(2),
-        reached_goal=False, collided=False,
-    )
+    step = {
+        "prev_distance": 2.0, "distance": 2.0, "bearing": 0.0, "clearance": 1.0,
+        "action": np.zeros(2), "prev_action": np.zeros(2),
+        "reached_goal": False, "collided": False,
+    }
     return compute_reward(RewardConfig(), **{**step, **changes})
 
 

@@ -2,10 +2,21 @@
 import math
 from dataclasses import dataclass
 from threading import Event
+
 import numpy as np
+
 from robonav.geometry import Pose
 from robonav.kinematics import limit_change, step_pose
-from robonav.robot_spec import DT, LIDAR_OFFSET_X, MAX_ANGULAR, MAX_ANGULAR_ACCEL, MAX_LINEAR, MAX_LINEAR_ACCEL, RANGE_MAX, ROBOT_RADIUS
+from robonav.robot_spec import (
+    DT,
+    LIDAR_OFFSET_X,
+    MAX_ANGULAR,
+    MAX_ANGULAR_ACCEL,
+    MAX_LINEAR,
+    MAX_LINEAR_ACCEL,
+    RANGE_MAX,
+    ROBOT_RADIUS,
+)
 from robonav.runtime.robot import SensorData
 
 NUM_BEAMS = 360

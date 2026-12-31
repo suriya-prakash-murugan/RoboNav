@@ -1,5 +1,13 @@
 # Prometheus and Grafana. Only reachable from this computer.
 services:
+  robot:
+    build: .
+    image: robonav
+    network_mode: host
+    command: ["--speed", "3", "--faults"]
+    volumes:
+      - ./models:/app/models:ro
+      
   prometheus:
     image: prom/prometheus:v3.5.0
     network_mode: host

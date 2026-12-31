@@ -1,17 +1,16 @@
+import mlflow
 import numpy as np
 import pytest
-import mlflow
 from pydantic import ValidationError
 
 from robonav.policies.sb3_policy import SB3Policy
 from robonav.training.config import TrainConfig, load_config
-from robonav.training.train_ppo import train
 from robonav.training.pipeline import run_training
 
-TINY = dict(
-    run_name="tiny", seed=0, total_steps=64, n_envs=2, n_steps=32,
-    batch_size=32, n_epochs=1, learning_rate=0.0003, gamma=0.995,
-)
+TINY = {
+    "run_name": "tiny", "seed": 0, "total_steps": 64, "n_envs": 2, "n_steps": 32,
+    "batch_size": 32, "n_epochs": 1, "learning_rate": 0.0003, "gamma": 0.995,
+}
 
 
 def test_config_file_loads():

@@ -14,7 +14,12 @@ from statistics import mean
 
 import torch
 
-from robonav.evaluation.conditions import CONDITIONS, NoSupervisor, load_rooms, make_robot
+from robonav.evaluation.conditions import (
+    CONDITIONS,
+    NoSupervisor,
+    load_rooms,
+    make_robot,
+)
 from robonav.policies.reactive import ReactivePolicy
 from robonav.policies.sb3_policy import SB3Policy
 from robonav.registry.models import ModelRegistry

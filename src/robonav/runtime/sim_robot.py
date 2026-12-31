@@ -1,8 +1,8 @@
 """A simulated robot behind the same interface as a real one."""
 from robonav.envs.navigation_env import DT
+from robonav.kinematics import limit_change, step_pose
 from robonav.robot_spec import MAX_ANGULAR_ACCEL, MAX_LINEAR_ACCEL
 from robonav.runtime.robot import RobotInterface, SensorData
-from robonav.kinematics import limit_change, step_pose
 from robonav.sim.lidar import scan, sensor_pose
 from robonav.sim.scenario import Scenario
 

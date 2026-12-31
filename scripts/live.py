@@ -38,12 +38,14 @@ class LiveRobot(SimRobot):
 parser = argparse.ArgumentParser()
 parser.add_argument("--speed", type=float, default=1.0, help="5 = five times real time")
 parser.add_argument("--faults", action="store_true", help="freeze the LiDAR in some rooms")
+parser.add_argument("--model", help="a model file; without it, the champion drives")
 args = parser.parse_args()
 
 metrics = Metrics()
-policy = TimedPolicy(SB3Policy(ModelRegistry().champion_path()), metrics)
-start_http_server(8000)
-print("Metrics on http://localhost:8000 - press Ctrl+C to stop")
+model = args.model or ModelRegistry().champion_path()
+policy = TimedPolicy(SB3Policy(model), metrics)
+start_http_server(8000, addr="127.0.0.1")
+print("Metrics on http://localhost:8000 - press Ctrl+C to stop", flush=True)
 
 rng = np.random.default_rng()
 try:
@@ -55,6 +57,6 @@ try:
         result = loop.drive_to(room.goal_x, room.goal_y)
         last = result.events[-1]
         print(f"{result.state.value:13} after {result.seconds:4.1f} s, {last.reason}"
-              f"{'  (LiDAR froze)' if breaks else ''}")
+              f"{'  (LiDAR froze)' if breaks else ''}", flush=True)
 except KeyboardInterrupt:
-    print("\nStopped")
+    print("\nStopped", flush=True)

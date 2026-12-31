@@ -17,6 +17,7 @@ dependencies = [
     "pyyaml>=6.0.5",
     "stable-baselines3>=2.9.2",
     "tensorboard>=2.22.0",
+    "torch>=2.14.1",
 ]
 
 [project.scripts]
@@ -31,3 +32,11 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.8",
 ]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

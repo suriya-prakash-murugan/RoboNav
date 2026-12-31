@@ -1,4 +1,5 @@
 """Train, score and record one policy."""
+import math
 from pathlib import Path
 
 import mlflow
@@ -27,7 +28,7 @@ def run_training(
         rooms = load_split("validation")[:eval_rooms]
         scores = summarize([run_episode(policy, room) for room in rooms])
         mlflow.log_metrics({
-            f"val.{name}": value for name, value in scores.items() if value == value
+            f"val.{name}": value for name, value in scores.items() if math.isnan(value) == value
         })
         mlflow.log_artifact(str(path))
     return scores

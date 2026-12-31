@@ -5,11 +5,11 @@ import numpy as np
 from robonav.geometry import Pose
 from robonav.policies.base import Policy
 from robonav.runtime.control_loop import ControlLoop
+from robonav.runtime.mission import State
 from robonav.runtime.sim_robot import SimRobot
 from robonav.safety.supervisor import SafetySupervisor
 from robonav.sim.scenario import Scenario
 from robonav.sim.world import World
-from robonav.runtime.mission import State
 
 EMPTY_ROOM = Scenario(World(), Pose(1, 2.5, 0), 4, 2.5)
 

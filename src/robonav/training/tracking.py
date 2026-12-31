@@ -34,7 +34,7 @@ class MLflowCallback(BaseCallback):
 
 
 def git(*args: str) -> str:
-    result = subprocess.run(["git", *args], capture_output=True, text=True)
+    result = subprocess.run(["git", *args], capture_output=True, text=True, check=False)
     return result.stdout.strip()
 
 

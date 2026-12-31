@@ -7,16 +7,16 @@ uv run python scripts/drive.py --no-supervisor          for comparison only
 import argparse
 from collections import Counter
 
+from robonav.evaluation.conditions import NoSupervisor, WatchedRobot
 from robonav.evaluation.splits import load_split
 from robonav.policies.random_policy import RandomPolicy
 from robonav.policies.reactive import ReactivePolicy
 from robonav.policies.sb3_policy import SB3Policy
 from robonav.registry.models import ModelRegistry
 from robonav.runtime.control_loop import ControlLoop
+from robonav.runtime.recorder import Recorder
 from robonav.runtime.sim_robot import SimRobot
 from robonav.safety.supervisor import SafetySupervisor
-from robonav.runtime.recorder import Recorder
-from robonav.evaluation.conditions import NoSupervisor, WatchedRobot 
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--policy", choices=["champion", "reactive", "random"], default="champion")

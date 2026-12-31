@@ -5,7 +5,7 @@ from robonav.registry.gate import check
 from robonav.registry.models import GateFailed, ModelRegistry
 from robonav.training.tracking import EXPERIMENT
 
-GOOD = dict(episodes=100, success_rate=0.97, collision_rate=0.01, latency_p99_ms=0.3)
+GOOD = {"episodes": 100, "success_rate": 0.97, "collision_rate": 0.01, "latency_p99_ms": 0.3}
 
 
 def test_good_model_passes():

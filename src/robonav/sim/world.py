@@ -1,7 +1,9 @@
 """The room: four walls and circular obstacles."""
 import math
 from dataclasses import dataclass
+
 from robonav.robot_spec import ROBOT_RADIUS
+
 
 @dataclass(frozen=True)
 class Circle:
