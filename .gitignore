@@ -14,7 +14,6 @@ wheels/
 .vscode/
 
 # Local/internal working files (not published)
-docs/
 models/
 runs/
 
