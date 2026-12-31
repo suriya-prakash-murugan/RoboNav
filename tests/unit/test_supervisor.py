@@ -72,3 +72,12 @@ def test_reckless_driver_never_crashes(room):
         robot.send(d.v, d.omega)
         robot.wait(DT)
         assert robot.clearance > 0
+
+def test_emergency_stop_stays_on_until_reset():
+    supervisor = SafetySupervisor()
+    supervisor.press_emergency_stop()
+    for _ in range(3):
+        d = supervisor.check(0.2, 0.0, HEALTHY, 10.0)
+        assert (d.v, d.omega, d.reason) == (0.0, 0.0, "emergency stop")
+    supervisor.reset_emergency_stop()
+    assert supervisor.check(0.2, 0.0, HEALTHY, 10.0).v == 0.2

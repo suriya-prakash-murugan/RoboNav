@@ -1,15 +1,11 @@
 """The last check before a command reaches the robot. It never trusts the policy."""
 import math
 from dataclasses import dataclass
-
+from threading import Event
 import numpy as np
-
 from robonav.geometry import Pose
 from robonav.kinematics import limit_change, step_pose
-from robonav.robot_spec import (
-    DT, LIDAR_OFFSET_X, MAX_ANGULAR, MAX_ANGULAR_ACCEL, MAX_LINEAR, MAX_LINEAR_ACCEL,
-    RANGE_MAX, ROBOT_RADIUS,
-)
+from robonav.robot_spec import DT, LIDAR_OFFSET_X, MAX_ANGULAR, MAX_ANGULAR_ACCEL, MAX_LINEAR, MAX_LINEAR_ACCEL, RANGE_MAX, ROBOT_RADIUS
 from robonav.runtime.robot import SensorData
 
 NUM_BEAMS = 360
@@ -30,7 +26,20 @@ class Decision:
 
 
 class SafetySupervisor:
+    def __init__(self):
+        self._emergency = Event()
+
+    def press_emergency_stop(self) -> None:
+        self._emergency.set()
+
+    def reset_emergency_stop(self) -> None:
+        """Only a person should call this, after checking the robot."""
+        self._emergency.clear()
+
     def check(self, v: float, omega: float, data: SensorData, now: float) -> Decision:
+        if self._emergency.is_set():
+            return Decision(0.0, 0.0, "emergency stop")
+        
         problem = self._find_problem(v, omega, data, now)
         if problem:
             return Decision(0.0, 0.0, problem)

@@ -7,6 +7,7 @@ from robonav.geometry import goal_in_robot_frame
 from robonav.perception.observation import InvalidScan, build_observation
 from robonav.policies.base import Policy
 from robonav.robot_spec import DT, action_to_command
+from robonav.runtime.policy_runner import PolicyRunner
 from robonav.runtime.robot import RobotInterface
 from robonav.safety.supervisor import Decision, SafetySupervisor
 
@@ -21,17 +22,18 @@ class DriveResult:
 class ControlLoop:
     def __init__(self, robot: RobotInterface, policy: Policy, supervisor: SafetySupervisor):
         self.robot = robot
-        self.policy = policy
+        self.runner = PolicyRunner(policy)
         self.supervisor = supervisor
         self.prev_action = STOP_ACTION
 
     def drive_to(self, goal_x: float, goal_y: float, max_seconds: float = 60.0) -> DriveResult:
-        self.policy.reset()
         self.prev_action = STOP_ACTION
         interventions = Counter()
         started = self.robot.now()
         reached = False
         try:
+            self.runner.reset()
+            self.runner.warm_up()
             while not reached and self.robot.now() - started < max_seconds - 1e-9:
                 decision = self.step(goal_x, goal_y)
                 if decision.reason:
@@ -50,7 +52,7 @@ class ControlLoop:
         try:
             goal = goal_in_robot_frame(data.pose, goal_x, goal_y)
             obs = build_observation(data.scan, goal, data.v, data.omega, self.prev_action)
-            action = self.policy.predict(obs)
+            action = self.runner.predict(obs)
         except InvalidScan:
             action = STOP_ACTION  # the policy can't see; the supervisor will say why
         self.prev_action = action
@@ -58,6 +60,8 @@ class ControlLoop:
         # 3. Check
         v, omega = action_to_command(action)
         decision = self.supervisor.check(v, omega, data, self.robot.now())
+        if self.runner.too_slow:
+            decision = Decision(0.0, 0.0, decision.reason or "policy too slow")
 
         # 4. Act
         self.robot.send(decision.v, decision.omega)
